@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T07:30:38.422423+09:00",
+  "updated_at": "2026-12-01T08:50:30.400815+09:00",
   "reports": [
+    {
+      "market_date": "2026-12-01",
+      "mode": "preopen",
+      "generated_at": "2026-12-01T08:50:30.400815+09:00",
+      "path": "reports/2026-12-01/preopen.json"
+    },
     {
       "market_date": "2026-12-01",
       "mode": "premarket",
