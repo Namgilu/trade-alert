@@ -1,0 +1,323 @@
+{
+  "version": 2,
+  "market_date": "2026-12-02",
+  "generated_at": "2026-12-02T09:10:30.981377+09:00",
+  "mode": "confirmation",
+  "themes": [
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 39.72909523521422,
+        "drawdown": -10.844744090589964,
+        "consolidation_range": 5.3358039332924045,
+        "down_volume_ratio": 0.7286011342754302,
+        "trend_breadth": 1.0,
+        "score": 74.21088099482674,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 33,
+        "turnover_cooldown_ratio": 0.37364302814959205
+      },
+      "stocks": [
+        {
+          "code": "000540",
+          "name": "흥국화재",
+          "change_rate": 1.69,
+          "trade_amount": 8000000.0,
+          "trade_volume": 2772.0,
+          "previous_volume": 30156.0,
+          "relative_volume": 0.09192200557103064,
+          "score": 38.362812206630046,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000370",
+          "name": "한화손해보험",
+          "change_rate": 0.96,
+          "trade_amount": 42000000.0,
+          "trade_volume": 6681.0,
+          "previous_volume": 182762.0,
+          "relative_volume": 0.03655573915803066,
+          "score": 23.84871310843062,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "031210",
+          "name": "서울보증보험",
+          "change_rate": 0.13,
+          "trade_amount": 33000000.0,
+          "trade_volume": 868.0,
+          "previous_volume": 54882.0,
+          "relative_volume": 0.01581575015487774,
+          "score": 16.558436643187367,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 20.924303412641976,
+        "drawdown": -8.614570972198198,
+        "consolidation_range": 5.640290138175197,
+        "down_volume_ratio": 1.4006920051999907,
+        "trend_breadth": 1.0,
+        "score": 64.7815663201221,
+        "turnover_spike_ratio": 16.225093630596994,
+        "days_since_turnover_spike": 44,
+        "turnover_cooldown_ratio": 0.08953037632104915
+      },
+      "stocks": [
+        {
+          "code": "111710",
+          "name": "남화산업",
+          "change_rate": 2.05,
+          "trade_amount": 2798000.0,
+          "trade_volume": 1034.0,
+          "previous_volume": 3658.0,
+          "relative_volume": 0.2826681246582832,
+          "score": 41.602117861771376,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "069640",
+          "name": "한세엠케이",
+          "change_rate": 2.3,
+          "trade_amount": 0.0,
+          "trade_volume": 139.0,
+          "previous_volume": 3576.0,
+          "relative_volume": 0.03887024608501118,
+          "score": 25.24613562513286,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "439270",
+          "name": "크리에이츠",
+          "change_rate": 2.73,
+          "trade_amount": 9122000.0,
+          "trade_volume": 1865.0,
+          "previous_volume": 96407.0,
+          "relative_volume": 0.019345068304168784,
+          "score": 21.26026105872014,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "44",
+      "name": "시멘트/레미콘",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 26.019845644983477,
+        "drawdown": -7.542333546366242,
+        "consolidation_range": 8.548600379608562,
+        "down_volume_ratio": 3.482643761999306,
+        "trend_breadth": 1.0,
+        "score": 63.329456155520724,
+        "turnover_spike_ratio": 59.915300708034366,
+        "days_since_turnover_spike": 9,
+        "turnover_cooldown_ratio": 0.10197269873465822
+      },
+      "stocks": [
+        {
+          "code": "079650",
+          "name": "서산",
+          "change_rate": 2.13,
+          "trade_amount": 906779000.0,
+          "trade_volume": 143730.0,
+          "previous_volume": 1186204.0,
+          "relative_volume": 0.1211680284335578,
+          "score": 76.93212669683258,
+          "signal": "거래 확인",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "023410",
+          "name": "유진기업",
+          "change_rate": 1.65,
+          "trade_amount": 46283000.0,
+          "trade_volume": 13724.0,
+          "previous_volume": 137882.0,
+          "relative_volume": 0.09953438447368039,
+          "score": 42.10789143402223,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": 3.757637380320221,
+            "direction": "중립",
+            "relevance": 0.76,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.61,
+            "event_count": 4,
+            "primary_event": {
+              "title": "합병등종료보고서(합병)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000395",
+              "published_at": "2026-12-01T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "타법인주식및출자증권취득결정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900765",
+              "published_at": "2026-12-01T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "합병등종료보고서(합병)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000395",
+              "published_at": "2026-12-01T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "타법인주식및출자증권처분결정(종속회사의주요경영사항)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900763",
+              "published_at": "2026-12-01T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900760",
+              "published_at": "2026-12-01T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "225530",
+          "name": "HC보광산업",
+          "change_rate": 1.66,
+          "trade_amount": 1784000.0,
+          "trade_volume": 839.0,
+          "previous_volume": 29723.0,
+          "relative_volume": 0.02822729872489318,
+          "score": 21.36678253599165,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "513",
+      "name": "미용기기",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 27.260273972602754,
+        "drawdown": -10.026575984368513,
+        "consolidation_range": 17.631813916897563,
+        "down_volume_ratio": 0.9376016014530475,
+        "trend_breadth": 1.0,
+        "score": 34.940240272334094,
+        "turnover_spike_ratio": 2.230076807435463,
+        "days_since_turnover_spike": 1,
+        "turnover_cooldown_ratio": 0.6071810507504877
+      },
+      "stocks": [
+        {
+          "code": "483650",
+          "name": "달바글로벌",
+          "change_rate": 1.28,
+          "trade_amount": 728000000.0,
+          "trade_volume": 5117.0,
+          "previous_volume": 136798.0,
+          "relative_volume": 0.03740551762452667,
+          "score": 51.35154178199964,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "256840",
+          "name": "한국비엔씨",
+          "change_rate": 1.83,
+          "trade_amount": 26782000.0,
+          "trade_volume": 10720.0,
+          "previous_volume": 362235.0,
+          "relative_volume": 0.029594048062721715,
+          "score": 23.00580083289729,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "216080",
+          "name": "제테마",
+          "change_rate": 1.43,
+          "trade_amount": 34380000.0,
+          "trade_volume": 5376.0,
+          "previous_volume": 306293.0,
+          "relative_volume": 0.017551821295295682,
+          "score": 19.420262481068143,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 14,
+  "telegram_text": "🔔 2026-12-02 09:10 장초 최종확인\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 손해보험 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +39.7% · 고점대비 -10.8%\n   15일 변동폭 5.3% · 하락거래대금비 0.73 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 33거래일 · 현재/고점 0.37배\n   1) 흥국화재(000540) · 신호 무효 38\n     등락 +1.69% · 거래대금 0억 · 전일거래량 대비 0.09배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 한화손해보험(000370) · 신호 무효 24\n     등락 +0.96% · 거래대금 0억 · 전일거래량 대비 0.04배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 서울보증보험(031210) · 신호 무효 17\n     등락 +0.13% · 거래대금 0억 · 전일거래량 대비 0.02배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 골프 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +20.9% · 고점대비 -8.6%\n   15일 변동폭 5.6% · 하락거래대금비 1.40 · 60일선 상회 100%\n   거래대금 최대 16.2배 · 폭발 후 44거래일 · 현재/고점 0.09배\n   1) 남화산업(111710) · 신호 무효 42\n     등락 +2.05% · 거래대금 0억 · 전일거래량 대비 0.28배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 한세엠케이(069640) · 신호 무효 25\n     등락 +2.30% · 거래대금 0억 · 전일거래량 대비 0.04배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 크리에이츠(439270) · 신호 무효 21\n     등락 +2.73% · 거래대금 0억 · 전일거래량 대비 0.02배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n3. 시멘트/레미콘 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +26.0% · 고점대비 -7.5%\n   15일 변동폭 8.5% · 하락거래대금비 3.48 · 60일선 상회 100%\n   거래대금 최대 59.9배 · 폭발 후 9거래일 · 현재/고점 0.10배\n   1) 서산(079650) · 거래 확인 77\n     등락 +2.13% · 거래대금 9억 · 전일거래량 대비 0.12배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 유진기업(023410) · 신호 무효 42\n     등락 +1.65% · 거래대금 0억 · 전일거래량 대비 0.10배\n     이벤트: 중립 +4 · 지분·경영권 · 시초가\n     핵심 공시: 합병등종료보고서(합병)\n   3) HC보광산업(225530) · 신호 무효 21\n     등락 +1.66% · 거래대금 0억 · 전일거래량 대비 0.03배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n4. 미용기기 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +27.3% · 고점대비 -10.0%\n   15일 변동폭 17.6% · 하락거래대금비 0.94 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 1거래일 · 현재/고점 0.61배\n   1) 달바글로벌(483650) · 신호 무효 51\n     등락 +1.28% · 거래대금 7억 · 전일거래량 대비 0.04배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 한국비엔씨(256840) · 신호 무효 23\n     등락 +1.83% · 거래대금 0억 · 전일거래량 대비 0.03배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 제테마(216080) · 신호 무효 19\n     등락 +1.43% · 거래대금 0억 · 전일거래량 대비 0.02배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 14건\n※ 뉴스·공시·초기 수급을 결합한 참고 지표입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
