@@ -1,0 +1,339 @@
+{
+  "version": 2,
+  "market_date": "2026-12-04",
+  "generated_at": "2026-12-04T07:30:40.284219+09:00",
+  "mode": "premarket",
+  "themes": [
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": 0.43,
+      "breadth": 0.375,
+      "trading_value": 73284000000.0,
+      "score": 70.56671747141783,
+      "pattern": {
+        "peak_return": 39.72909523521422,
+        "drawdown": -10.844744090589964,
+        "consolidation_range": 5.3358039332924045,
+        "down_volume_ratio": 0.7286011342754302,
+        "trend_breadth": 1.0,
+        "score": 74.21088099482674,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 33,
+        "turnover_cooldown_ratio": 0.37364302814959205
+      },
+      "stocks": [
+        {
+          "code": "000540",
+          "name": "흥국화재",
+          "change_rate": 3.18,
+          "trade_amount": 112000000.0,
+          "trade_volume": 37116.0,
+          "previous_volume": 52868.0,
+          "relative_volume": 0.7020503896496936,
+          "score": 54.649371675546774,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000370",
+          "name": "한화손해보험",
+          "change_rate": 3.0,
+          "trade_amount": 3040000000.0,
+          "trade_volume": 466497.0,
+          "previous_volume": 196240.0,
+          "relative_volume": 2.377175907052589,
+          "score": 54.23460348258979,
+          "signal": "낮은 우선순위",
+          "event_summary": {
+            "score": -0.5012549673960097,
+            "direction": "중립",
+            "relevance": 0.52,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.75,
+            "event_count": 1,
+            "primary_event": {
+              "title": "특수관계인에대한부동산매도",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000360",
+              "published_at": "2026-12-03T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "특수관계인에대한부동산매도",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000360",
+              "published_at": "2026-12-03T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "001450",
+          "name": "현대해상",
+          "change_rate": 1.4,
+          "trade_amount": 10367000000.0,
+          "trade_volume": 288432.0,
+          "previous_volume": 749774.0,
+          "relative_volume": 0.38469192049871026,
+          "score": 51.91091013708524,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": 0.77,
+      "breadth": 0.6666666666666666,
+      "trading_value": 7473384000.0,
+      "score": 62.56433137210378,
+      "pattern": {
+        "peak_return": 20.924303412641976,
+        "drawdown": -8.614570972198198,
+        "consolidation_range": 5.640290138175197,
+        "down_volume_ratio": 1.4006920051999907,
+        "trend_breadth": 1.0,
+        "score": 64.7815663201221,
+        "turnover_spike_ratio": 16.225093630596994,
+        "days_since_turnover_spike": 44,
+        "turnover_cooldown_ratio": 0.08953037632104915
+      },
+      "stocks": [
+        {
+          "code": "439270",
+          "name": "크리에이츠",
+          "change_rate": 11.89,
+          "trade_amount": 5341085000.0,
+          "trade_volume": 969876.0,
+          "previous_volume": 134819.0,
+          "relative_volume": 7.193911837352302,
+          "score": 63.14108284302595,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "100120",
+          "name": "뷰웍스",
+          "change_rate": 5.55,
+          "trade_amount": 685021000.0,
+          "trade_volume": 24326.0,
+          "previous_volume": 9053.0,
+          "relative_volume": 2.6870650613056446,
+          "score": 56.2949289968721,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "019010",
+          "name": "베뉴지",
+          "change_rate": 3.32,
+          "trade_amount": 68306000.0,
+          "trade_volume": 21163.0,
+          "previous_volume": 44642.0,
+          "relative_volume": 0.4740603019577976,
+          "score": 52.86415976610287,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "44",
+      "name": "시멘트/레미콘",
+      "change_rate": 1.73,
+      "breadth": 0.5333333333333333,
+      "trading_value": 37789874000.0,
+      "score": 61.330037732192615,
+      "pattern": {
+        "peak_return": 26.019845644983477,
+        "drawdown": -7.542333546366242,
+        "consolidation_range": 8.548600379608562,
+        "down_volume_ratio": 3.482643761999306,
+        "trend_breadth": 1.0,
+        "score": 63.329456155520724,
+        "turnover_spike_ratio": 59.915300708034366,
+        "days_since_turnover_spike": 9,
+        "turnover_cooldown_ratio": 0.10197269873465822
+      },
+      "stocks": [
+        {
+          "code": "037760",
+          "name": "쎄니트",
+          "change_rate": 7.14,
+          "trade_amount": 49565000.0,
+          "trade_volume": 22232.0,
+          "previous_volume": 11459.0,
+          "relative_volume": 1.9401343921808185,
+          "score": 58.43250943304816,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "038500",
+          "name": "삼표시멘트",
+          "change_rate": 4.87,
+          "trade_amount": 5295086000.0,
+          "trade_volume": 889278.0,
+          "previous_volume": 730724.0,
+          "relative_volume": 1.2169820616265512,
+          "score": 54.94020174074047,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "183190",
+          "name": "아세아시멘트",
+          "change_rate": 3.64,
+          "trade_amount": 427000000.0,
+          "trade_volume": 54218.0,
+          "previous_volume": 69370.0,
+          "relative_volume": 0.7815770505982413,
+          "score": 53.04789404843278,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "513",
+      "name": "미용기기",
+      "change_rate": 3.68,
+      "breadth": 0.3684210526315789,
+      "trading_value": 251365526000.0,
+      "score": 37.20878493398398,
+      "pattern": {
+        "peak_return": 27.260273972602754,
+        "drawdown": -10.026575984368513,
+        "consolidation_range": 17.631813916897563,
+        "down_volume_ratio": 0.9376016014530475,
+        "trend_breadth": 1.0,
+        "score": 34.940240272334094,
+        "turnover_spike_ratio": 2.230076807435463,
+        "days_since_turnover_spike": 1,
+        "turnover_cooldown_ratio": 0.6071810507504877
+      },
+      "stocks": [
+        {
+          "code": "336570",
+          "name": "원텍",
+          "change_rate": 5.48,
+          "trade_amount": 1027731000.0,
+          "trade_volume": 272977.0,
+          "previous_volume": 257909.0,
+          "relative_volume": 1.0584237075867844,
+          "score": 49.80104763214985,
+          "signal": "낮은 우선순위",
+          "event_summary": {
+            "score": -0.17200889999999996,
+            "direction": "중립",
+            "relevance": 0.21,
+            "confirmed": 0.86,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.95,
+            "event_count": 1,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000098",
+              "published_at": "2026-12-03T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "256840",
+          "name": "한국비엔씨",
+          "change_rate": 4.21,
+          "trade_amount": 1202837000.0,
+          "trade_volume": 469554.0,
+          "previous_volume": 241000.0,
+          "relative_volume": 1.948356846473029,
+          "score": 47.89450392580369,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "214150",
+          "name": "클래시스",
+          "change_rate": 2.61,
+          "trade_amount": 4848076000.0,
+          "trade_volume": 206733.0,
+          "previous_volume": 246553.0,
+          "relative_volume": 0.8384931434620548,
+          "score": 45.58565563926523,
+          "signal": "낮은 우선순위",
+          "event_summary": {
+            "score": 0.555237,
+            "direction": "중립",
+            "relevance": 0.34,
+            "confirmed": 0.85,
+            "event_type": "market_commentary",
+            "horizon": "open",
+            "confidence": 0.95,
+            "event_count": 1,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "기업설명회(IR)개최",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900251",
+              "published_at": "2026-12-03T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 12,
+  "telegram_text": "🌅 2026-12-04 07:30 3개월 조정 후보\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 손해보험 · 강도 71/100\n   등락 +0.43% · 확산도 38%\n   3개월 고점상승 +39.7% · 고점대비 -10.8%\n   15일 변동폭 5.3% · 하락거래대금비 0.73 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 33거래일 · 현재/고점 0.37배\n   1) 흥국화재(000540) · 낮은 우선순위 55 · 전일 +3.18%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 한화손해보험(000370) · 낮은 우선순위 54 · 전일 +3.00%\n     이벤트: 중립 -1 · 지분·경영권 · 시초가\n     핵심 공시: 특수관계인에대한부동산매도\n   3) 현대해상(001450) · 낮은 우선순위 52 · 전일 +1.40%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 골프 · 강도 63/100\n   등락 +0.77% · 확산도 67%\n   3개월 고점상승 +20.9% · 고점대비 -8.6%\n   15일 변동폭 5.6% · 하락거래대금비 1.40 · 60일선 상회 100%\n   거래대금 최대 16.2배 · 폭발 후 44거래일 · 현재/고점 0.09배\n   1) 크리에이츠(439270) · 장전 관심 63 · 전일 +11.89%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 뷰웍스(100120) · 장전 관심 56 · 전일 +5.55%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 베뉴지(019010) · 낮은 우선순위 53 · 전일 +3.32%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n3. 시멘트/레미콘 · 강도 61/100\n   등락 +1.73% · 확산도 53%\n   3개월 고점상승 +26.0% · 고점대비 -7.5%\n   15일 변동폭 8.5% · 하락거래대금비 3.48 · 60일선 상회 100%\n   거래대금 최대 59.9배 · 폭발 후 9거래일 · 현재/고점 0.10배\n   1) 쎄니트(037760) · 장전 관심 58 · 전일 +7.14%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 삼표시멘트(038500) · 낮은 우선순위 55 · 전일 +4.87%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 아세아시멘트(183190) · 낮은 우선순위 53 · 전일 +3.64%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n4. 미용기기 · 강도 37/100\n   등락 +3.68% · 확산도 37%\n   3개월 고점상승 +27.3% · 고점대비 -10.0%\n   15일 변동폭 17.6% · 하락거래대금비 0.94 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 1거래일 · 현재/고점 0.61배\n   1) 원텍(336570) · 낮은 우선순위 50 · 전일 +5.48%\n     이벤트: 중립 -0 · 지분·경영권 · 시초가\n   2) 한국비엔씨(256840) · 낮은 우선순위 48 · 전일 +4.21%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 클래시스(214150) · 낮은 우선순위 46 · 전일 +2.61%\n     이벤트: 중립 +1 · 시황·반복보도 · 시초가\n\n⚠️ 일부 데이터 처리 실패: 12건\n※ 3개월 가격·거래량 패턴과 뉴스·공시를 결합한 후보이며 09:10 최종확인 전에는 거래 신호가 아닙니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
