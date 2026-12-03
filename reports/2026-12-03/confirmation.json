@@ -1,0 +1,333 @@
+{
+  "version": 2,
+  "market_date": "2026-12-03",
+  "generated_at": "2026-12-03T09:10:34.389510+09:00",
+  "mode": "confirmation",
+  "themes": [
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 39.72909523521422,
+        "drawdown": -10.844744090589964,
+        "consolidation_range": 5.3358039332924045,
+        "down_volume_ratio": 0.7286011342754302,
+        "trend_breadth": 1.0,
+        "score": 74.21088099482674,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 33,
+        "turnover_cooldown_ratio": 0.37364302814959205
+      },
+      "stocks": [
+        {
+          "code": "000370",
+          "name": "한화손해보험",
+          "change_rate": 3.0,
+          "trade_amount": 1503000000.0,
+          "trade_volume": 231730.0,
+          "previous_volume": 196240.0,
+          "relative_volume": 1.1808499796167957,
+          "score": 77.08704669795368,
+          "signal": "거래 확인",
+          "event_summary": {
+            "score": 0.0854045245075573,
+            "direction": "중립",
+            "relevance": 0.22,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.91,
+            "event_count": 2,
+            "primary_event": {
+              "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000183",
+              "published_at": "2026-12-02T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "가족친화인증ㆍ유효기간연장ㆍ인증취소(자율공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800338",
+              "published_at": "2026-12-02T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000183",
+              "published_at": "2026-12-02T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000540",
+          "name": "흥국화재",
+          "change_rate": 1.17,
+          "trade_amount": 11000000.0,
+          "trade_volume": 3827.0,
+          "previous_volume": 52868.0,
+          "relative_volume": 0.07238783385034425,
+          "score": 32.23650765793597,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "001450",
+          "name": "현대해상",
+          "change_rate": 1.26,
+          "trade_amount": 401000000.0,
+          "trade_volume": 11178.0,
+          "previous_volume": 749774.0,
+          "relative_volume": 0.014908492425717616,
+          "score": 26.11700453039445,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 20.924303412641976,
+        "drawdown": -8.614570972198198,
+        "consolidation_range": 5.640290138175197,
+        "down_volume_ratio": 1.4006920051999907,
+        "trend_breadth": 1.0,
+        "score": 64.7815663201221,
+        "turnover_spike_ratio": 16.225093630596994,
+        "days_since_turnover_spike": 44,
+        "turnover_cooldown_ratio": 0.08953037632104915
+      },
+      "stocks": [
+        {
+          "code": "439270",
+          "name": "크리에이츠",
+          "change_rate": 7.17,
+          "trade_amount": 1566342000.0,
+          "trade_volume": 287763.0,
+          "previous_volume": 134819.0,
+          "relative_volume": 2.1344395077845113,
+          "score": 86.05429864253395,
+          "signal": "거래 확인",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "067900",
+          "name": "와이엔텍",
+          "change_rate": 1.26,
+          "trade_amount": 14376000.0,
+          "trade_volume": 2568.0,
+          "previous_volume": 12978.0,
+          "relative_volume": 0.19787332408691632,
+          "score": 40.40437735705804,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": 0.19427183047323468,
+            "direction": "중립",
+            "relevance": 0.46,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.99,
+            "event_count": 1,
+            "primary_event": {
+              "title": "임시주주총회결과",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900317",
+              "published_at": "2026-12-02T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "임시주주총회결과",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900317",
+              "published_at": "2026-12-02T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "111710",
+          "name": "남화산업",
+          "change_rate": 1.46,
+          "trade_amount": 2000.0,
+          "trade_volume": 1.0,
+          "previous_volume": 11292.0,
+          "relative_volume": 8.855827134254339e-05,
+          "score": 16.895927601809955,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "44",
+      "name": "시멘트/레미콘",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 26.019845644983477,
+        "drawdown": -7.542333546366242,
+        "consolidation_range": 8.548600379608562,
+        "down_volume_ratio": 3.482643761999306,
+        "trend_breadth": 1.0,
+        "score": 63.329456155520724,
+        "turnover_spike_ratio": 59.915300708034366,
+        "days_since_turnover_spike": 9,
+        "turnover_cooldown_ratio": 0.10197269873465822
+      },
+      "stocks": [
+        {
+          "code": "011390",
+          "name": "부산산업",
+          "change_rate": 2.52,
+          "trade_amount": 23000000.0,
+          "trade_volume": 619.0,
+          "previous_volume": 6955.0,
+          "relative_volume": 0.08900071890726097,
+          "score": 39.3059880490413,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "060560",
+          "name": "HC홈센타",
+          "change_rate": 2.09,
+          "trade_amount": 8000.0,
+          "trade_volume": 5.0,
+          "previous_volume": 6128.0,
+          "relative_volume": 0.0008159268929503916,
+          "score": 18.036334292173873,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "225530",
+          "name": "HC보광산업",
+          "change_rate": 1.9,
+          "trade_amount": 719000.0,
+          "trade_volume": 341.0,
+          "previous_volume": 27291.0,
+          "relative_volume": 0.012494961708988311,
+          "score": 17.708463751881567,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "513",
+      "name": "미용기기",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 27.260273972602754,
+        "drawdown": -10.026575984368513,
+        "consolidation_range": 17.631813916897563,
+        "down_volume_ratio": 0.9376016014530475,
+        "trend_breadth": 1.0,
+        "score": 34.940240272334094,
+        "turnover_spike_ratio": 2.230076807435463,
+        "days_since_turnover_spike": 1,
+        "turnover_cooldown_ratio": 0.6071810507504877
+      },
+      "stocks": [
+        {
+          "code": "256840",
+          "name": "한국비엔씨",
+          "change_rate": 0.2,
+          "trade_amount": 132601000.0,
+          "trade_volume": 52635.0,
+          "previous_volume": 241000.0,
+          "relative_volume": 0.218402489626556,
+          "score": 41.13263088976423,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "450950",
+          "name": "아스테라시스",
+          "change_rate": 0.2,
+          "trade_amount": 3904000.0,
+          "trade_volume": 800.0,
+          "previous_volume": 13397.0,
+          "relative_volume": 0.059714861536164815,
+          "score": 26.99829673637233,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "336570",
+          "name": "원텍",
+          "change_rate": 0.55,
+          "trade_amount": 33805000.0,
+          "trade_volume": 9183.0,
+          "previous_volume": 257909.0,
+          "relative_volume": 0.0356055818137405,
+          "score": 21.984447437462745,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 14,
+  "telegram_text": "🔔 2026-12-03 09:10 장초 최종확인\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 손해보험 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +39.7% · 고점대비 -10.8%\n   15일 변동폭 5.3% · 하락거래대금비 0.73 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 33거래일 · 현재/고점 0.37배\n   1) 한화손해보험(000370) · 거래 확인 77\n     등락 +3.00% · 거래대금 15억 · 전일거래량 대비 1.18배\n     이벤트: 중립 +0 · 지분·경영권 · 시초가\n     핵심 공시: 임원ㆍ주요주주특정증권등소유상황보고서\n   2) 흥국화재(000540) · 신호 무효 32\n     등락 +1.17% · 거래대금 0억 · 전일거래량 대비 0.07배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 현대해상(001450) · 신호 무효 26\n     등락 +1.26% · 거래대금 4억 · 전일거래량 대비 0.01배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 골프 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +20.9% · 고점대비 -8.6%\n   15일 변동폭 5.6% · 하락거래대금비 1.40 · 60일선 상회 100%\n   거래대금 최대 16.2배 · 폭발 후 44거래일 · 현재/고점 0.09배\n   1) 크리에이츠(439270) · 거래 확인 86\n     등락 +7.17% · 거래대금 16억 · 전일거래량 대비 2.13배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 와이엔텍(067900) · 신호 무효 40\n     등락 +1.26% · 거래대금 0억 · 전일거래량 대비 0.20배\n     이벤트: 중립 +0 · 지분·경영권 · 시초가\n     핵심 공시: 임시주주총회결과\n   3) 남화산업(111710) · 신호 무효 17\n     등락 +1.46% · 거래대금 0억 · 전일거래량 대비 0.00배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n3. 시멘트/레미콘 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +26.0% · 고점대비 -7.5%\n   15일 변동폭 8.5% · 하락거래대금비 3.48 · 60일선 상회 100%\n   거래대금 최대 59.9배 · 폭발 후 9거래일 · 현재/고점 0.10배\n   1) 부산산업(011390) · 신호 무효 39\n     등락 +2.52% · 거래대금 0억 · 전일거래량 대비 0.09배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) HC홈센타(060560) · 신호 무효 18\n     등락 +2.09% · 거래대금 0억 · 전일거래량 대비 0.00배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) HC보광산업(225530) · 신호 무효 18\n     등락 +1.90% · 거래대금 0억 · 전일거래량 대비 0.01배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n4. 미용기기 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +27.3% · 고점대비 -10.0%\n   15일 변동폭 17.6% · 하락거래대금비 0.94 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 1거래일 · 현재/고점 0.61배\n   1) 한국비엔씨(256840) · 신호 무효 41\n     등락 +0.20% · 거래대금 1억 · 전일거래량 대비 0.22배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 아스테라시스(450950) · 신호 무효 27\n     등락 +0.20% · 거래대금 0억 · 전일거래량 대비 0.06배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 원텍(336570) · 신호 무효 22\n     등락 +0.55% · 거래대금 0억 · 전일거래량 대비 0.04배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 14건\n※ 뉴스·공시·초기 수급을 결합한 참고 지표입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
