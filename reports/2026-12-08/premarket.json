@@ -1,0 +1,249 @@
+{
+  "version": 2,
+  "market_date": "2026-12-08",
+  "generated_at": "2026-12-08T07:30:38.690614+09:00",
+  "mode": "premarket",
+  "themes": [
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": 2.6,
+      "breadth": 0.875,
+      "trading_value": 87224000000.0,
+      "score": 67.71453073098607,
+      "pattern": {
+        "peak_return": 34.48020435202614,
+        "drawdown": -9.020663216785785,
+        "consolidation_range": 4.817479728193419,
+        "down_volume_ratio": 0.8086430701899637,
+        "trend_breadth": 1.0,
+        "score": 70.84855270380714,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 35,
+        "turnover_cooldown_ratio": 0.36275630932490655
+      },
+      "stocks": [
+        {
+          "code": "001450",
+          "name": "현대해상",
+          "change_rate": 7.87,
+          "trade_amount": 21025000000.0,
+          "trade_volume": 557368.0,
+          "previous_volume": 338921.0,
+          "relative_volume": 1.6445366324305664,
+          "score": 61.12954954482345,
+          "signal": "장전 관심",
+          "event_summary": {
+            "score": -0.08058204,
+            "direction": "중립",
+            "relevance": 0.19,
+            "confirmed": 0.84,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.99,
+            "event_count": 1,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000319",
+              "published_at": "2026-12-07T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000370",
+          "name": "한화손해보험",
+          "change_rate": 5.55,
+          "trade_amount": 1778000000.0,
+          "trade_volume": 271854.0,
+          "previous_volume": 193294.0,
+          "relative_volume": 1.4064275145633076,
+          "score": 57.58247883659268,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "005830",
+          "name": "DB손해보험",
+          "change_rate": 4.26,
+          "trade_amount": 31420000000.0,
+          "trade_volume": 185066.0,
+          "previous_volume": 295317.0,
+          "relative_volume": 0.6266689692770819,
+          "score": 55.54589377322729,
+          "signal": "장전 관심",
+          "event_summary": {
+            "score": -0.18898064999999997,
+            "direction": "중립",
+            "relevance": 0.23,
+            "confirmed": 0.87,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.95,
+            "event_count": 1,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000301",
+              "published_at": "2026-12-07T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "44",
+      "name": "시멘트/레미콘",
+      "change_rate": 1.87,
+      "breadth": 0.6666666666666666,
+      "trading_value": 14592581000.0,
+      "score": 62.480048814008846,
+      "pattern": {
+        "peak_return": 27.709497206703926,
+        "drawdown": -6.821172069217896,
+        "consolidation_range": 8.548600379608562,
+        "down_volume_ratio": 1.3612377736041599,
+        "trend_breadth": 1.0,
+        "score": 64.68241036942217,
+        "turnover_spike_ratio": 59.915300708034366,
+        "days_since_turnover_spike": 11,
+        "turnover_cooldown_ratio": 0.07351989429235518
+      },
+      "stocks": [
+        {
+          "code": "001520",
+          "name": "동양",
+          "change_rate": 3.25,
+          "trade_amount": 207000000.0,
+          "trade_volume": 206218.0,
+          "previous_volume": 169439.0,
+          "relative_volume": 1.2170633679377239,
+          "score": 52.73539681888683,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "183190",
+          "name": "아세아시멘트",
+          "change_rate": 2.98,
+          "trade_amount": 241000000.0,
+          "trade_volume": 30598.0,
+          "previous_volume": 45360.0,
+          "relative_volume": 0.6745590828924162,
+          "score": 52.320012203502216,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "038500",
+          "name": "삼표시멘트",
+          "change_rate": 2.46,
+          "trade_amount": 3551138000.0,
+          "trade_volume": 621764.0,
+          "previous_volume": 1211505.0,
+          "relative_volume": 0.5132162062888721,
+          "score": 51.52001220350221,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": 2.54,
+      "breadth": 0.7333333333333333,
+      "trading_value": 9044685000.0,
+      "score": 56.42061665780834,
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -6.265269089214498,
+        "consolidation_range": 6.099611624386103,
+        "down_volume_ratio": 1.3880777205124741,
+        "trend_breadth": 1.0,
+        "score": 57.553666656245106,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 39,
+        "turnover_cooldown_ratio": 0.1625734335889777
+      },
+      "stocks": [
+        {
+          "code": "122450",
+          "name": "KX",
+          "change_rate": 8.7,
+          "trade_amount": 1063812000.0,
+          "trade_volume": 419039.0,
+          "previous_volume": 51980.0,
+          "relative_volume": 8.061542901115814,
+          "score": 59.60515416445209,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "019010",
+          "name": "베뉴지",
+          "change_rate": 3.72,
+          "trade_amount": 158267000.0,
+          "trade_volume": 50218.0,
+          "previous_volume": 48345.0,
+          "relative_volume": 1.0387423725307685,
+          "score": 51.943615702913625,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "081660",
+          "name": "미스토홀딩스",
+          "change_rate": 3.03,
+          "trade_amount": 2686000000.0,
+          "trade_volume": 79709.0,
+          "previous_volume": 105375.0,
+          "relative_volume": 0.7564317912218268,
+          "score": 50.882077241375164,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 9,
+  "telegram_text": "🌅 2026-12-08 07:30 3개월 조정 후보\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 손해보험 · 강도 68/100\n   등락 +2.60% · 확산도 88%\n   3개월 고점상승 +34.5% · 고점대비 -9.0%\n   15일 변동폭 4.8% · 하락거래대금비 0.81 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 35거래일 · 현재/고점 0.36배\n   1) 현대해상(001450) · 장전 관심 61 · 전일 +7.87%\n     이벤트: 중립 -0 · 지분·경영권 · 시초가\n   2) 한화손해보험(000370) · 장전 관심 58 · 전일 +5.55%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) DB손해보험(005830) · 장전 관심 56 · 전일 +4.26%\n     이벤트: 중립 -0 · 지분·경영권 · 시초가\n\n2. 시멘트/레미콘 · 강도 62/100\n   등락 +1.87% · 확산도 67%\n   3개월 고점상승 +27.7% · 고점대비 -6.8%\n   15일 변동폭 8.5% · 하락거래대금비 1.36 · 60일선 상회 100%\n   거래대금 최대 59.9배 · 폭발 후 11거래일 · 현재/고점 0.07배\n   1) 동양(001520) · 낮은 우선순위 53 · 전일 +3.25%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 아세아시멘트(183190) · 낮은 우선순위 52 · 전일 +2.98%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 삼표시멘트(038500) · 낮은 우선순위 52 · 전일 +2.46%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n3. 골프 · 강도 56/100\n   등락 +2.54% · 확산도 73%\n   3개월 고점상승 +23.8% · 고점대비 -6.3%\n   15일 변동폭 6.1% · 하락거래대금비 1.39 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 39거래일 · 현재/고점 0.16배\n   1) KX(122450) · 장전 관심 60 · 전일 +8.70%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 베뉴지(019010) · 낮은 우선순위 52 · 전일 +3.72%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 미스토홀딩스(081660) · 낮은 우선순위 51 · 전일 +3.03%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 9건\n※ 3개월 가격·거래량 패턴과 뉴스·공시를 결합한 후보이며 09:10 최종확인 전에는 거래 신호가 아닙니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}

@@ -1,0 +1,108 @@
+{
+  "version": 4,
+  "market_date": "2026-12-08",
+  "candidates": [
+    {
+      "theme": {
+        "id": "164",
+        "name": "손해보험",
+        "change_rate": 2.6,
+        "breadth": 0.875,
+        "trading_value": 87224000000.0,
+        "stocks": [
+          {
+            "code": "001450",
+            "name": "현대해상"
+          },
+          {
+            "code": "000370",
+            "name": "한화손해보험"
+          },
+          {
+            "code": "005830",
+            "name": "DB손해보험"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 34.48020435202614,
+        "drawdown": -9.020663216785785,
+        "consolidation_range": 4.817479728193419,
+        "down_volume_ratio": 0.8086430701899637,
+        "trend_breadth": 1.0,
+        "score": 70.84855270380714,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 35,
+        "turnover_cooldown_ratio": 0.36275630932490655
+      }
+    },
+    {
+      "theme": {
+        "id": "44",
+        "name": "시멘트/레미콘",
+        "change_rate": 1.87,
+        "breadth": 0.6666666666666666,
+        "trading_value": 14592581000.0,
+        "stocks": [
+          {
+            "code": "001520",
+            "name": "동양"
+          },
+          {
+            "code": "183190",
+            "name": "아세아시멘트"
+          },
+          {
+            "code": "038500",
+            "name": "삼표시멘트"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 27.709497206703926,
+        "drawdown": -6.821172069217896,
+        "consolidation_range": 8.548600379608562,
+        "down_volume_ratio": 1.3612377736041599,
+        "trend_breadth": 1.0,
+        "score": 64.68241036942217,
+        "turnover_spike_ratio": 59.915300708034366,
+        "days_since_turnover_spike": 11,
+        "turnover_cooldown_ratio": 0.07351989429235518
+      }
+    },
+    {
+      "theme": {
+        "id": "496",
+        "name": "골프",
+        "change_rate": 2.54,
+        "breadth": 0.7333333333333333,
+        "trading_value": 9044685000.0,
+        "stocks": [
+          {
+            "code": "122450",
+            "name": "KX"
+          },
+          {
+            "code": "019010",
+            "name": "베뉴지"
+          },
+          {
+            "code": "081660",
+            "name": "미스토홀딩스"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -6.265269089214498,
+        "consolidation_range": 6.099611624386103,
+        "down_volume_ratio": 1.3880777205124741,
+        "trend_breadth": 1.0,
+        "score": 57.553666656245106,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 39,
+        "turnover_cooldown_ratio": 0.1625734335889777
+      }
+    }
+  ]
+}
