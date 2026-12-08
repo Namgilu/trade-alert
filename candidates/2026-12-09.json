@@ -1,0 +1,74 @@
+{
+  "version": 4,
+  "market_date": "2026-12-09",
+  "candidates": [
+    {
+      "theme": {
+        "id": "164",
+        "name": "손해보험",
+        "change_rate": 2.6,
+        "breadth": 0.875,
+        "trading_value": 87224000000.0,
+        "stocks": [
+          {
+            "code": "000370",
+            "name": "한화손해보험"
+          },
+          {
+            "code": "003690",
+            "name": "코리안리"
+          },
+          {
+            "code": "031210",
+            "name": "서울보증보험"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 34.48020435202614,
+        "drawdown": -9.020663216785785,
+        "consolidation_range": 4.817479728193419,
+        "down_volume_ratio": 0.8086430701899637,
+        "trend_breadth": 1.0,
+        "score": 70.84855270380714,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 35,
+        "turnover_cooldown_ratio": 0.36275630932490655
+      }
+    },
+    {
+      "theme": {
+        "id": "496",
+        "name": "골프",
+        "change_rate": 2.54,
+        "breadth": 0.7333333333333333,
+        "trading_value": 9044685000.0,
+        "stocks": [
+          {
+            "code": "067900",
+            "name": "와이엔텍"
+          },
+          {
+            "code": "025980",
+            "name": "아난티"
+          },
+          {
+            "code": "019010",
+            "name": "베뉴지"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -6.265269089214498,
+        "consolidation_range": 6.099611624386103,
+        "down_volume_ratio": 1.3880777205124741,
+        "trend_breadth": 1.0,
+        "score": 57.553666656245106,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 39,
+        "turnover_cooldown_ratio": 0.1625734335889777
+      }
+    }
+  ]
+}

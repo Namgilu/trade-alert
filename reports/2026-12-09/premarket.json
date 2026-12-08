@@ -1,0 +1,170 @@
+{
+  "version": 2,
+  "market_date": "2026-12-09",
+  "generated_at": "2026-12-09T07:30:39.465995+09:00",
+  "mode": "premarket",
+  "themes": [
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": 2.6,
+      "breadth": 0.875,
+      "trading_value": 87224000000.0,
+      "score": 67.72126979823608,
+      "pattern": {
+        "peak_return": 34.48020435202614,
+        "drawdown": -9.020663216785785,
+        "consolidation_range": 4.817479728193419,
+        "down_volume_ratio": 0.8086430701899637,
+        "trend_breadth": 1.0,
+        "score": 70.84855270380714,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 35,
+        "turnover_cooldown_ratio": 0.36275630932490655
+      },
+      "stocks": [
+        {
+          "code": "000370",
+          "name": "한화손해보험",
+          "change_rate": 4.57,
+          "trade_amount": 2073000000.0,
+          "trade_volume": 306730.0,
+          "previous_volume": 271854.0,
+          "relative_volume": 1.1282894494839142,
+          "score": 56.07647129571288,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "003690",
+          "name": "코리안리",
+          "change_rate": 4.37,
+          "trade_amount": 4290000000.0,
+          "trade_volume": 338483.0,
+          "previous_volume": 277902.0,
+          "relative_volume": 1.2179941130326517,
+          "score": 55.76877898802057,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "031210",
+          "name": "서울보증보험",
+          "change_rate": 3.9,
+          "trade_amount": 2869000000.0,
+          "trade_volume": 72687.0,
+          "previous_volume": 38069.0,
+          "relative_volume": 1.9093488139956396,
+          "score": 55.04570206494364,
+          "signal": "장전 관심",
+          "event_summary": {
+            "score": 0.0,
+            "direction": "중립",
+            "relevance": 0.47,
+            "confirmed": 0.89,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.98,
+            "event_count": 2,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "주주총회소집공고",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000287",
+              "published_at": "2026-12-08T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주주총회소집결의",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800491",
+              "published_at": "2026-12-08T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": 2.54,
+      "breadth": 0.7333333333333333,
+      "trading_value": 9044685000.0,
+      "score": 56.42061665780834,
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -6.265269089214498,
+        "consolidation_range": 6.099611624386103,
+        "down_volume_ratio": 1.3880777205124741,
+        "trend_breadth": 1.0,
+        "score": 57.553666656245106,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 39,
+        "turnover_cooldown_ratio": 0.1625734335889777
+      },
+      "stocks": [
+        {
+          "code": "067900",
+          "name": "와이엔텍",
+          "change_rate": 6.61,
+          "trade_amount": 199112000.0,
+          "trade_volume": 33604.0,
+          "previous_volume": 16143.0,
+          "relative_volume": 2.081645295174379,
+          "score": 56.38976954906747,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "025980",
+          "name": "아난티",
+          "change_rate": 4.11,
+          "trade_amount": 2665083000.0,
+          "trade_volume": 744717.0,
+          "previous_volume": 1052167.0,
+          "relative_volume": 0.7077935346765295,
+          "score": 52.54361570291363,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "019010",
+          "name": "베뉴지",
+          "change_rate": 2.69,
+          "trade_amount": 179937000.0,
+          "trade_volume": 56446.0,
+          "previous_volume": 50218.0,
+          "relative_volume": 1.1240192759568282,
+          "score": 50.35900031829824,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 6,
+  "telegram_text": "🌅 2026-12-09 07:30 3개월 조정 후보\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 손해보험 · 강도 68/100\n   등락 +2.60% · 확산도 88%\n   3개월 고점상승 +34.5% · 고점대비 -9.0%\n   15일 변동폭 4.8% · 하락거래대금비 0.81 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 35거래일 · 현재/고점 0.36배\n   1) 한화손해보험(000370) · 장전 관심 56 · 전일 +4.57%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 코리안리(003690) · 장전 관심 56 · 전일 +4.37%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 서울보증보험(031210) · 장전 관심 55 · 전일 +3.90%\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n\n2. 골프 · 강도 56/100\n   등락 +2.54% · 확산도 73%\n   3개월 고점상승 +23.8% · 고점대비 -6.3%\n   15일 변동폭 6.1% · 하락거래대금비 1.39 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 39거래일 · 현재/고점 0.16배\n   1) 와이엔텍(067900) · 장전 관심 56 · 전일 +6.61%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 아난티(025980) · 낮은 우선순위 53 · 전일 +4.11%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 베뉴지(019010) · 낮은 우선순위 50 · 전일 +2.69%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 6건\n※ 3개월 가격·거래량 패턴과 뉴스·공시를 결합한 후보이며 09:10 최종확인 전에는 거래 신호가 아닙니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
