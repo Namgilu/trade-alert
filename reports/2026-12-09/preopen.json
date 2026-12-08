@@ -1,0 +1,201 @@
+{
+  "version": 2,
+  "market_date": "2026-12-09",
+  "generated_at": "2026-12-09T08:50:30.843957+09:00",
+  "mode": "preopen",
+  "themes": [
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": 2.6,
+      "breadth": 0.875,
+      "trading_value": 87224000000.0,
+      "score": 42.83176702240553,
+      "pattern": {
+        "peak_return": 34.48020435202614,
+        "drawdown": -9.020663216785785,
+        "consolidation_range": 4.817479728193419,
+        "down_volume_ratio": 0.8086430701899637,
+        "trend_breadth": 1.0,
+        "score": 70.84855270380714,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 35,
+        "turnover_cooldown_ratio": 0.36275630932490655
+      },
+      "stocks": [
+        {
+          "code": "000810",
+          "name": "삼성화재",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 59499.0,
+          "relative_volume": null,
+          "score": 41.70805703020119,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 574000.0,
+            "expected_change_rate": 0.0,
+            "expected_volume": 186.0,
+            "expected_trade_amount": 106764000.0,
+            "total_ask_volume": 267.0,
+            "total_bid_volume": 12.0,
+            "bid_ask_ratio": 0.0449438202247191,
+            "order_imbalance": -0.9139784946236559
+          },
+          "has_error": true
+        },
+        {
+          "code": "005830",
+          "name": "DB손해보험",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 188854.0,
+          "relative_volume": null,
+          "score": 22.340765083714217,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 176300.0,
+            "expected_change_rate": -0.11,
+            "expected_volume": 14.0,
+            "expected_trade_amount": 2468200.0,
+            "total_ask_volume": 102.0,
+            "total_bid_volume": 7.0,
+            "bid_ask_ratio": 0.06862745098039216,
+            "order_imbalance": -0.8715596330275229
+          },
+          "has_error": true
+        },
+        {
+          "code": "001450",
+          "name": "현대해상",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 442564.0,
+          "relative_volume": null,
+          "score": 20.09013473658657,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 38800.0,
+            "expected_change_rate": -1.02,
+            "expected_volume": 209.0,
+            "expected_trade_amount": 8109200.0,
+            "total_ask_volume": 1810.0,
+            "total_bid_volume": 7.0,
+            "bid_ask_ratio": 0.0038674033149171273,
+            "order_imbalance": -0.992294991744634
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": 2.54,
+      "breadth": 0.7333333333333333,
+      "trading_value": 9044685000.0,
+      "score": 39.41119716342827,
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -6.265269089214498,
+        "consolidation_range": 6.099611624386103,
+        "down_volume_ratio": 1.3880777205124741,
+        "trend_breadth": 1.0,
+        "score": 57.553666656245106,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 39,
+        "turnover_cooldown_ratio": 0.1625734335889777
+      },
+      "stocks": [
+        {
+          "code": "070960",
+          "name": "모나용평",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 4883.0,
+          "relative_volume": null,
+          "score": 33.62042103833888,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 1850.0,
+            "expected_change_rate": 3.35,
+            "expected_volume": 2.0,
+            "expected_trade_amount": 3700.0,
+            "total_ask_volume": 593.0,
+            "total_bid_volume": 228.0,
+            "bid_ask_ratio": 0.3844856661045531,
+            "order_imbalance": -0.4445797807551766
+          },
+          "has_error": true
+        },
+        {
+          "code": "081660",
+          "name": "미스토홀딩스",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 167191.0,
+          "relative_volume": null,
+          "score": 30.89576258281172,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 32200.0,
+            "expected_change_rate": -3.16,
+            "expected_volume": 500.0,
+            "expected_trade_amount": 16100000.0,
+            "total_ask_volume": 52.0,
+            "total_bid_volume": 136.0,
+            "bid_ask_ratio": 2.6153846153846154,
+            "order_imbalance": 0.44680851063829785
+          },
+          "has_error": true
+        },
+        {
+          "code": "069640",
+          "name": "한세엠케이",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 20540.0,
+          "relative_volume": null,
+          "score": 24.28912912116531,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 0.0,
+            "expected_change_rate": 0.0,
+            "expected_volume": 0.0,
+            "expected_trade_amount": 0.0,
+            "total_ask_volume": 1055.0,
+            "total_bid_volume": 260.0,
+            "bid_ask_ratio": 0.24644549763033174,
+            "order_imbalance": -0.6045627376425855
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 6,
+  "telegram_text": "⏱️ 2026-12-09 08:55 장전 중간확정\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 손해보험 · 강도 43/100\n   등락 +2.60% · 확산도 88%\n   3개월 고점상승 +34.5% · 고점대비 -9.0%\n   15일 변동폭 4.8% · 하락거래대금비 0.81 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 35거래일 · 현재/고점 0.36배\n   1) 삼성화재(000810) · 장전 제외 42\n     예상 +0.00% · 체결가 574,000원 · 거래량 186주\n     매수/매도 잔량비 0.04배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) DB손해보험(005830) · 장전 제외 22\n     예상 -0.11% · 체결가 176,300원 · 거래량 14주\n     매수/매도 잔량비 0.07배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 현대해상(001450) · 장전 제외 20\n     예상 -1.02% · 체결가 38,800원 · 거래량 209주\n     매수/매도 잔량비 0.00배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 골프 · 강도 39/100\n   등락 +2.54% · 확산도 73%\n   3개월 고점상승 +23.8% · 고점대비 -6.3%\n   15일 변동폭 6.1% · 하락거래대금비 1.39 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 39거래일 · 현재/고점 0.16배\n   1) 모나용평(070960) · 장전 제외 34\n     예상 +3.35% · 체결가 1,850원 · 거래량 2주\n     매수/매도 잔량비 0.38배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 미스토홀딩스(081660) · 장전 제외 31\n     예상 -3.16% · 체결가 32,200원 · 거래량 500주\n     매수/매도 잔량비 2.62배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 한세엠케이(069640) · 장전 제외 24\n     예상 +0.00% · 체결가 0원 · 거래량 0주\n     매수/매도 잔량비 0.25배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 6건\n※ 동시호가 예상체결 데이터는 09:00 전 바뀔 수 있으며 09:10 최종 확인 전 중간 신호입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
