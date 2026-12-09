@@ -1,0 +1,249 @@
+{
+  "version": 2,
+  "market_date": "2026-12-10",
+  "generated_at": "2026-12-10T07:30:46.469908+09:00",
+  "mode": "premarket",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": 0.89,
+      "breadth": 0.4878048780487805,
+      "trading_value": 89856397000.0,
+      "score": 83.70484881462737,
+      "pattern": {
+        "peak_return": 36.26368784013043,
+        "drawdown": -13.5160019035529,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.6355883544677129,
+        "trend_breadth": 1.0,
+        "score": 89.12692426919676,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13014938235594797
+      },
+      "stocks": [
+        {
+          "code": "285130",
+          "name": "SK케미칼",
+          "change_rate": 11.35,
+          "trade_amount": 3065000000.0,
+          "trade_volume": 68521.0,
+          "previous_volume": 42660.0,
+          "relative_volume": 1.6062119081106423,
+          "score": 73.34280724756812,
+          "signal": "장전 우선관심",
+          "event_summary": {
+            "score": 17.87852743240463,
+            "direction": "호재",
+            "relevance": 0.84,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.54,
+            "event_count": 3,
+            "primary_event": {
+              "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000325",
+              "published_at": "2026-12-09T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "기업가치제고계획예고(안내공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800495",
+              "published_at": "2026-12-09T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000325",
+              "published_at": "2026-12-09T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "수시공시의무관련사항(공정공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800391",
+              "published_at": "2026-12-09T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "041960",
+          "name": "코미팜",
+          "change_rate": 7.91,
+          "trade_amount": 3277197000.0,
+          "trade_volume": 365979.0,
+          "previous_volume": 246113.0,
+          "relative_volume": 1.4870364426096956,
+          "score": 65.21082758827222,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "950130",
+          "name": "엑세스바이오",
+          "change_rate": 6.93,
+          "trade_amount": 337231000.0,
+          "trade_volume": 136017.0,
+          "previous_volume": 52068.0,
+          "relative_volume": 2.6122954597833603,
+          "score": 63.70313528057992,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": 2.6,
+      "breadth": 0.875,
+      "trading_value": 87224000000.0,
+      "score": 65.83459694218604,
+      "pattern": {
+        "peak_return": 34.48020435202614,
+        "drawdown": -9.020663216785785,
+        "consolidation_range": 4.817479728193419,
+        "down_volume_ratio": 0.8086430701899637,
+        "trend_breadth": 1.0,
+        "score": 68.6289375790424,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 35,
+        "turnover_cooldown_ratio": 0.36275630932490655
+      },
+      "stocks": [
+        {
+          "code": "000370",
+          "name": "한화손해보험",
+          "change_rate": 2.48,
+          "trade_amount": 1990000000.0,
+          "trade_volume": 286018.0,
+          "previous_volume": 306730.0,
+          "relative_volume": 0.932474814983862,
+          "score": 52.389418466315746,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000540",
+          "name": "흥국화재",
+          "change_rate": 1.63,
+          "trade_amount": 89000000.0,
+          "trade_volume": 29005.0,
+          "previous_volume": 31362.0,
+          "relative_volume": 0.9248453542503667,
+          "score": 51.08172615862344,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "003690",
+          "name": "코리안리",
+          "change_rate": 1.49,
+          "trade_amount": 2990000000.0,
+          "trade_volume": 232514.0,
+          "previous_volume": 338483.0,
+          "relative_volume": 0.6869296242351906,
+          "score": 50.866341543238825,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": 0.84,
+      "breadth": 0.4,
+      "trading_value": 8579492000.0,
+      "score": 54.659166462755714,
+      "pattern": {
+        "peak_return": 24.211034196224546,
+        "drawdown": -5.477897349563898,
+        "consolidation_range": 6.990848362030944,
+        "down_volume_ratio": 1.39452427747567,
+        "trend_breadth": 1.0,
+        "score": 55.48137230912437,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 40,
+        "turnover_cooldown_ratio": 0.13825018356857013
+      },
+      "stocks": [
+        {
+          "code": "067900",
+          "name": "와이엔텍",
+          "change_rate": 3.32,
+          "trade_amount": 612231000.0,
+          "trade_volume": 99133.0,
+          "previous_volume": 33604.0,
+          "relative_volume": 2.95003571003452,
+          "score": 50.88786853876586,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "215000",
+          "name": "골프존",
+          "change_rate": 2.03,
+          "trade_amount": 294917000.0,
+          "trade_volume": 8420.0,
+          "previous_volume": 5642.0,
+          "relative_volume": 1.4923785891527828,
+          "score": 48.90325315415047,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "121440",
+          "name": "골프존홀딩스",
+          "change_rate": 1.83,
+          "trade_amount": 227822000.0,
+          "trade_volume": 25911.0,
+          "previous_volume": 21301.0,
+          "relative_volume": 1.2164217642364208,
+          "score": 48.59556084645816,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 9,
+  "telegram_text": "🌅 2026-12-10 07:30 3개월 조정 후보\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 강도 84/100\n   등락 +0.89% · 확산도 49%\n   3개월 고점상승 +36.3% · 고점대비 -13.5%\n   15일 변동폭 11.7% · 하락거래대금비 0.64 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 41거래일 · 현재/고점 0.13배\n   1) SK케미칼(285130) · 장전 우선관심 73 · 전일 +11.35%\n     이벤트: 호재 +18 · 지분·경영권 · 시초가\n     핵심 공시: 주요사항보고서(자기주식취득신탁계약체결결정)\n   2) 코미팜(041960) · 장전 관심 65 · 전일 +7.91%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 엑세스바이오(950130) · 장전 관심 64 · 전일 +6.93%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 손해보험 · 강도 66/100\n   등락 +2.60% · 확산도 88%\n   3개월 고점상승 +34.5% · 고점대비 -9.0%\n   15일 변동폭 4.8% · 하락거래대금비 0.81 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 35거래일 · 현재/고점 0.36배\n   1) 한화손해보험(000370) · 낮은 우선순위 52 · 전일 +2.48%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 흥국화재(000540) · 낮은 우선순위 51 · 전일 +1.63%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 코리안리(003690) · 낮은 우선순위 51 · 전일 +1.49%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n3. 골프 · 강도 55/100\n   등락 +0.84% · 확산도 40%\n   3개월 고점상승 +24.2% · 고점대비 -5.5%\n   15일 변동폭 7.0% · 하락거래대금비 1.39 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 40거래일 · 현재/고점 0.14배\n   1) 와이엔텍(067900) · 낮은 우선순위 51 · 전일 +3.32%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 골프존(215000) · 낮은 우선순위 49 · 전일 +2.03%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 골프존홀딩스(121440) · 낮은 우선순위 49 · 전일 +1.83%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 9건\n※ 3개월 가격·거래량 패턴과 뉴스·공시를 결합한 후보이며 09:10 최종확인 전에는 거래 신호가 아닙니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
