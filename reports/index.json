@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T09:10:30.039023+09:00",
+  "updated_at": "2026-12-11T07:30:49.169267+09:00",
   "reports": [
+    {
+      "market_date": "2026-12-11",
+      "mode": "premarket",
+      "generated_at": "2026-12-11T07:30:49.169267+09:00",
+      "path": "reports/2026-12-11/premarket.json"
+    },
     {
       "market_date": "2026-12-10",
       "mode": "confirmation",

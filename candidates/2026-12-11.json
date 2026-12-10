@@ -1,0 +1,108 @@
+{
+  "version": 4,
+  "market_date": "2026-12-11",
+  "candidates": [
+    {
+      "theme": {
+        "id": "108",
+        "name": "백신/진단시약/방역(신종플루, AI 등)",
+        "change_rate": 0.89,
+        "breadth": 0.4878048780487805,
+        "trading_value": 89856397000.0,
+        "stocks": [
+          {
+            "code": "261780",
+            "name": "아리바이오랩"
+          },
+          {
+            "code": "285130",
+            "name": "SK케미칼"
+          },
+          {
+            "code": "128940",
+            "name": "한미약품"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 36.26368784013043,
+        "drawdown": -13.5160019035529,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.6355883544677129,
+        "trend_breadth": 1.0,
+        "score": 89.12692426919676,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13014938235594797
+      }
+    },
+    {
+      "theme": {
+        "id": "164",
+        "name": "손해보험",
+        "change_rate": 2.6,
+        "breadth": 0.875,
+        "trading_value": 87224000000.0,
+        "stocks": [
+          {
+            "code": "000400",
+            "name": "롯데손해보험"
+          },
+          {
+            "code": "000540",
+            "name": "흥국화재"
+          },
+          {
+            "code": "000370",
+            "name": "한화손해보험"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 34.48020435202614,
+        "drawdown": -9.020663216785785,
+        "consolidation_range": 4.817479728193419,
+        "down_volume_ratio": 0.8086430701899637,
+        "trend_breadth": 1.0,
+        "score": 68.6289375790424,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 35,
+        "turnover_cooldown_ratio": 0.36275630932490655
+      }
+    },
+    {
+      "theme": {
+        "id": "496",
+        "name": "골프",
+        "change_rate": 0.84,
+        "breadth": 0.4,
+        "trading_value": 8579492000.0,
+        "stocks": [
+          {
+            "code": "070960",
+            "name": "모나용평"
+          },
+          {
+            "code": "019010",
+            "name": "베뉴지"
+          },
+          {
+            "code": "111710",
+            "name": "남화산업"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 24.211034196224546,
+        "drawdown": -5.477897349563898,
+        "consolidation_range": 6.990848362030944,
+        "down_volume_ratio": 1.39452427747567,
+        "trend_breadth": 1.0,
+        "score": 55.48137230912437,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 40,
+        "turnover_cooldown_ratio": 0.13825018356857013
+      }
+    }
+  ]
+}

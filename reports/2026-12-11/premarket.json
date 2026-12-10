@@ -1,0 +1,238 @@
+{
+  "version": 2,
+  "market_date": "2026-12-11",
+  "generated_at": "2026-12-11T07:30:49.169267+09:00",
+  "mode": "premarket",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": 0.89,
+      "breadth": 0.4878048780487805,
+      "trading_value": 89856397000.0,
+      "score": 83.25788562881725,
+      "pattern": {
+        "peak_return": 36.26368784013043,
+        "drawdown": -13.5160019035529,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.6355883544677129,
+        "trend_breadth": 1.0,
+        "score": 89.12692426919676,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13014938235594797
+      },
+      "stocks": [
+        {
+          "code": "261780",
+          "name": "아리바이오랩",
+          "change_rate": 9.31,
+          "trade_amount": 7621281000.0,
+          "trade_volume": 1985426.0,
+          "previous_volume": 751388.0,
+          "relative_volume": 2.6423445676534625,
+          "score": 67.25293294566586,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "285130",
+          "name": "SK케미칼",
+          "change_rate": 4.08,
+          "trade_amount": 7597000000.0,
+          "trade_volume": 163784.0,
+          "previous_volume": 68521.0,
+          "relative_volume": 2.390274514382452,
+          "score": 59.206779099512005,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "128940",
+          "name": "한미약품",
+          "change_rate": 2.81,
+          "trade_amount": 44469000000.0,
+          "trade_volume": 93826.0,
+          "previous_volume": 94229.0,
+          "relative_volume": 0.995723185006739,
+          "score": 57.252932945665854,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": 2.6,
+      "breadth": 0.875,
+      "trading_value": 87224000000.0,
+      "score": 65.85099544618603,
+      "pattern": {
+        "peak_return": 34.48020435202614,
+        "drawdown": -9.020663216785785,
+        "consolidation_range": 4.817479728193419,
+        "down_volume_ratio": 0.8086430701899637,
+        "trend_breadth": 1.0,
+        "score": 68.6289375790424,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 35,
+        "turnover_cooldown_ratio": 0.36275630932490655
+      },
+      "stocks": [
+        {
+          "code": "000540",
+          "name": "흥국화재",
+          "change_rate": 0.0,
+          "trade_amount": 69000000.0,
+          "trade_volume": 22707.0,
+          "previous_volume": 29005.0,
+          "relative_volume": 0.7828650232718497,
+          "score": 48.75851702093112,
+          "signal": "낮은 우선순위",
+          "event_summary": {
+            "score": 0.6559401599999999,
+            "direction": "중립",
+            "relevance": 0.48,
+            "confirmed": 0.87,
+            "event_type": "financing",
+            "horizon": "open",
+            "confidence": 0.79,
+            "event_count": 2,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "[발행조건확정]증권신고서(채무증권)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000758",
+              "published_at": "2026-12-10T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "[기재정정]증권신고서(채무증권)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000728",
+              "published_at": "2026-12-10T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000400",
+          "name": "롯데손해보험",
+          "change_rate": 0.0,
+          "trade_amount": 1474000000.0,
+          "trade_volume": 555217.0,
+          "previous_volume": 441024.0,
+          "relative_volume": 1.258926951821216,
+          "score": 48.57813347693113,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000370",
+          "name": "한화손해보험",
+          "change_rate": -0.29,
+          "trade_amount": 1696000000.0,
+          "trade_volume": 246579.0,
+          "previous_volume": 286018.0,
+          "relative_volume": 0.8621100769881616,
+          "score": 48.13197963077728,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": 0.84,
+      "breadth": 0.4,
+      "trading_value": 8579492000.0,
+      "score": 54.659166462755714,
+      "pattern": {
+        "peak_return": 24.211034196224546,
+        "drawdown": -5.477897349563898,
+        "consolidation_range": 6.990848362030944,
+        "down_volume_ratio": 1.39452427747567,
+        "trend_breadth": 1.0,
+        "score": 55.48137230912437,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 40,
+        "turnover_cooldown_ratio": 0.13825018356857013
+      },
+      "stocks": [
+        {
+          "code": "070960",
+          "name": "모나용평",
+          "change_rate": 1.96,
+          "trade_amount": 28000000.0,
+          "trade_volume": 15404.0,
+          "previous_volume": 12005.0,
+          "relative_volume": 1.2831320283215326,
+          "score": 48.795560846458166,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "019010",
+          "name": "베뉴지",
+          "change_rate": 1.85,
+          "trade_amount": 166961000.0,
+          "trade_volume": 50781.0,
+          "previous_volume": 25157.0,
+          "relative_volume": 2.018563421711651,
+          "score": 48.626330077227394,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "111710",
+          "name": "남화산업",
+          "change_rate": 1.56,
+          "trade_amount": 9378000.0,
+          "trade_volume": 3288.0,
+          "previous_volume": 9018.0,
+          "relative_volume": 0.364604125083167,
+          "score": 48.18017623107355,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 9,
+  "telegram_text": "🌅 2026-12-11 07:30 3개월 조정 후보\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 강도 83/100\n   등락 +0.89% · 확산도 49%\n   3개월 고점상승 +36.3% · 고점대비 -13.5%\n   15일 변동폭 11.7% · 하락거래대금비 0.64 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 41거래일 · 현재/고점 0.13배\n   1) 아리바이오랩(261780) · 장전 관심 67 · 전일 +9.31%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) SK케미칼(285130) · 장전 관심 59 · 전일 +4.08%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 한미약품(128940) · 장전 관심 57 · 전일 +2.81%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 손해보험 · 강도 66/100\n   등락 +2.60% · 확산도 88%\n   3개월 고점상승 +34.5% · 고점대비 -9.0%\n   15일 변동폭 4.8% · 하락거래대금비 0.81 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 35거래일 · 현재/고점 0.36배\n   1) 흥국화재(000540) · 낮은 우선순위 49 · 전일 +0.00%\n     이벤트: 중립 +1 · 자금조달 · 시초가\n   2) 롯데손해보험(000400) · 낮은 우선순위 49 · 전일 +0.00%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 한화손해보험(000370) · 낮은 우선순위 48 · 전일 -0.29%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n3. 골프 · 강도 55/100\n   등락 +0.84% · 확산도 40%\n   3개월 고점상승 +24.2% · 고점대비 -5.5%\n   15일 변동폭 7.0% · 하락거래대금비 1.39 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 40거래일 · 현재/고점 0.14배\n   1) 모나용평(070960) · 낮은 우선순위 49 · 전일 +1.96%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 베뉴지(019010) · 낮은 우선순위 49 · 전일 +1.85%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 남화산업(111710) · 낮은 우선순위 48 · 전일 +1.56%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 9건\n※ 3개월 가격·거래량 패턴과 뉴스·공시를 결합한 후보이며 09:10 최종확인 전에는 거래 신호가 아닙니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
