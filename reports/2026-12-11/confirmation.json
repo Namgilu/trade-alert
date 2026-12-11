@@ -1,0 +1,254 @@
+{
+  "version": 2,
+  "market_date": "2026-12-11",
+  "generated_at": "2026-12-11T09:10:31.401553+09:00",
+  "mode": "confirmation",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": -1.83,
+      "breadth": 0.04878048780487805,
+      "trading_value": 3687914000.0,
+      "score": 48.54198843888848,
+      "pattern": {
+        "peak_return": 36.26368784013043,
+        "drawdown": -13.5160019035529,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.6355883544677129,
+        "trend_breadth": 1.0,
+        "score": 89.12692426919676,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13014938235594797
+      },
+      "stocks": [
+        {
+          "code": "019170",
+          "name": "신풍제약",
+          "change_rate": -0.85,
+          "trade_amount": 135000000.0,
+          "trade_volume": 16682.0,
+          "previous_volume": 107365.0,
+          "relative_volume": 0.15537651934988125,
+          "score": 39.517461220688354,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "009290",
+          "name": "광동제약",
+          "change_rate": 0.0,
+          "trade_amount": 74000000.0,
+          "trade_volume": 11465.0,
+          "previous_volume": 157633.0,
+          "relative_volume": 0.07273223246401452,
+          "score": 33.54062779237366,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": 0.12299364,
+            "direction": "중립",
+            "relevance": 0.29,
+            "confirmed": 0.84,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.99,
+            "event_count": 1,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800906",
+              "published_at": "2026-12-10T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "003850",
+          "name": "보령",
+          "change_rate": 0.0,
+          "trade_amount": 24000000.0,
+          "trade_volume": 2733.0,
+          "previous_volume": 53752.0,
+          "relative_volume": 0.05084461973507962,
+          "score": 28.342412805970827,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": 2.9056369167218614,
+            "direction": "중립",
+            "relevance": 0.43,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.66,
+            "event_count": 1,
+            "primary_event": {
+              "title": "자기주식처분결과보고서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000275",
+              "published_at": "2026-12-10T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "자기주식처분결과보고서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000275",
+              "published_at": "2026-12-10T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": -0.45,
+      "breadth": 0.625,
+      "trading_value": 3896000000.0,
+      "score": 57.05653841656987,
+      "pattern": {
+        "peak_return": 34.48020435202614,
+        "drawdown": -9.020663216785785,
+        "consolidation_range": 4.817479728193419,
+        "down_volume_ratio": 0.8086430701899637,
+        "trend_breadth": 1.0,
+        "score": 68.6289375790424,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 35,
+        "turnover_cooldown_ratio": 0.36275630932490655
+      },
+      "stocks": [
+        {
+          "code": "005830",
+          "name": "DB손해보험",
+          "change_rate": 0.3,
+          "trade_amount": 2835000000.0,
+          "trade_volume": 16627.0,
+          "previous_volume": 411931.0,
+          "relative_volume": 0.04036355603244233,
+          "score": 57.273567755209996,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000400",
+          "name": "롯데손해보험",
+          "change_rate": 0.19,
+          "trade_amount": 125000000.0,
+          "trade_volume": 47594.0,
+          "previous_volume": 555217.0,
+          "relative_volume": 0.08572143864471009,
+          "score": 38.53531527907709,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "003690",
+          "name": "코리안리",
+          "change_rate": 0.08,
+          "trade_amount": 123000000.0,
+          "trade_volume": 9672.0,
+          "previous_volume": 610378.0,
+          "relative_volume": 0.015845918430873983,
+          "score": 22.772661623517354,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": -1.0,
+      "breadth": 0.06666666666666667,
+      "trading_value": 449906000.0,
+      "score": 26.31345931178493,
+      "pattern": {
+        "peak_return": 24.211034196224546,
+        "drawdown": -5.477897349563898,
+        "consolidation_range": 6.990848362030944,
+        "down_volume_ratio": 1.39452427747567,
+        "trend_breadth": 1.0,
+        "score": 55.48137230912437,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 40,
+        "turnover_cooldown_ratio": 0.13825018356857013
+      },
+      "stocks": [
+        {
+          "code": "121440",
+          "name": "골프존홀딩스",
+          "change_rate": 0.0,
+          "trade_amount": 5834000.0,
+          "trade_volume": 665.0,
+          "previous_volume": 4044.0,
+          "relative_volume": 0.16444114737883284,
+          "score": 36.124033359171214,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "215000",
+          "name": "골프존",
+          "change_rate": 0.57,
+          "trade_amount": 13232000.0,
+          "trade_volume": 379.0,
+          "previous_volume": 5827.0,
+          "relative_volume": 0.06504204564956238,
+          "score": 28.71718402842354,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "110790",
+          "name": "크리스에프앤씨",
+          "change_rate": 0.0,
+          "trade_amount": 10000.0,
+          "trade_volume": 4.0,
+          "previous_volume": 4374.0,
+          "relative_volume": 0.0009144947416552355,
+          "score": 16.062403512152358,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 10,
+  "telegram_text": "🔔 2026-12-11 09:10 장초 최종확인\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 강도 49/100\n   등락 -1.83% · 확산도 5%\n   3개월 고점상승 +36.3% · 고점대비 -13.5%\n   15일 변동폭 11.7% · 하락거래대금비 0.64 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 41거래일 · 현재/고점 0.13배\n   1) 신풍제약(019170) · 신호 무효 40\n     등락 -0.85% · 거래대금 1억 · 전일거래량 대비 0.16배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 광동제약(009290) · 신호 무효 34\n     등락 +0.00% · 거래대금 1억 · 전일거래량 대비 0.07배\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n   3) 보령(003850) · 신호 무효 28\n     등락 +0.00% · 거래대금 0억 · 전일거래량 대비 0.05배\n     이벤트: 중립 +3 · 지분·경영권 · 시초가\n     핵심 공시: 자기주식처분결과보고서\n\n2. 손해보험 · 강도 57/100\n   등락 -0.45% · 확산도 62%\n   3개월 고점상승 +34.5% · 고점대비 -9.0%\n   15일 변동폭 4.8% · 하락거래대금비 0.81 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 35거래일 · 현재/고점 0.36배\n   1) DB손해보험(005830) · 신호 무효 57\n     등락 +0.30% · 거래대금 28억 · 전일거래량 대비 0.04배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 롯데손해보험(000400) · 신호 무효 39\n     등락 +0.19% · 거래대금 1억 · 전일거래량 대비 0.09배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 코리안리(003690) · 신호 무효 23\n     등락 +0.08% · 거래대금 1억 · 전일거래량 대비 0.02배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n3. 골프 · 강도 26/100\n   등락 -1.00% · 확산도 7%\n   3개월 고점상승 +24.2% · 고점대비 -5.5%\n   15일 변동폭 7.0% · 하락거래대금비 1.39 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 40거래일 · 현재/고점 0.14배\n   1) 골프존홀딩스(121440) · 신호 무효 36\n     등락 +0.00% · 거래대금 0억 · 전일거래량 대비 0.16배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 골프존(215000) · 신호 무효 29\n     등락 +0.57% · 거래대금 0억 · 전일거래량 대비 0.07배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 크리스에프앤씨(110790) · 신호 무효 16\n     등락 +0.00% · 거래대금 0억 · 전일거래량 대비 0.00배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 10건\n※ 뉴스·공시·초기 수급을 결합한 참고 지표입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
