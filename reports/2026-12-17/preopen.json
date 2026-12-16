@@ -1,0 +1,380 @@
+{
+  "version": 2,
+  "market_date": "2026-12-17",
+  "generated_at": "2026-12-17T08:50:33.800456+09:00",
+  "mode": "preopen",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": 0.89,
+      "breadth": 0.4878048780487805,
+      "trading_value": 89856397000.0,
+      "score": 57.58367444004369,
+      "pattern": {
+        "peak_return": 36.26368784013043,
+        "drawdown": -13.5160019035529,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.6355883544677129,
+        "trend_breadth": 1.0,
+        "score": 89.12692426919676,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13014938235594797
+      },
+      "stocks": [
+        {
+          "code": "128940",
+          "name": "한미약품",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 58025.0,
+          "relative_volume": null,
+          "score": 58.42165025127954,
+          "signal": "장전 제외",
+          "event_summary": {
+            "score": 0.405607472106926,
+            "direction": "중립",
+            "relevance": 0.5,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.95,
+            "event_count": 2,
+            "primary_event": {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801600",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "기타경영사항(자율공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801629",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801600",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": {
+            "expected_price": 450000.0,
+            "expected_change_rate": 0.0,
+            "expected_volume": 62.0,
+            "expected_trade_amount": 27900000.0,
+            "total_ask_volume": 9.0,
+            "total_bid_volume": 54.0,
+            "bid_ask_ratio": 6.0,
+            "order_imbalance": 0.7142857142857143
+          },
+          "has_error": true
+        },
+        {
+          "code": "000100",
+          "name": "유한양행",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 171502.0,
+          "relative_volume": null,
+          "score": 42.077316485432895,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 75300.0,
+            "expected_change_rate": 0.67,
+            "expected_volume": 66.0,
+            "expected_trade_amount": 4969800.0,
+            "total_ask_volume": 45.0,
+            "total_bid_volume": 111.0,
+            "bid_ask_ratio": 2.466666666666667,
+            "order_imbalance": 0.4230769230769231
+          },
+          "has_error": true
+        },
+        {
+          "code": "302440",
+          "name": "SK바이오사이언스",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 55880.0,
+          "relative_volume": null,
+          "score": 30.905738910465484,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 37100.0,
+            "expected_change_rate": -0.13,
+            "expected_volume": 6.0,
+            "expected_trade_amount": 222600.0,
+            "total_ask_volume": 105.0,
+            "total_bid_volume": 70.0,
+            "bid_ask_ratio": 0.6666666666666666,
+            "order_imbalance": -0.2
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": 1.9,
+      "breadth": 0.875,
+      "trading_value": 134148000000.0,
+      "score": 66.13850341552264,
+      "pattern": {
+        "peak_return": 30.589582087753687,
+        "drawdown": -6.6894541807211105,
+        "consolidation_range": 6.405431580954368,
+        "down_volume_ratio": 0.95991173049562,
+        "trend_breadth": 1.0,
+        "score": 57.95782668961392,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 37,
+        "turnover_cooldown_ratio": 0.3029939893951397
+      },
+      "stocks": [
+        {
+          "code": "000810",
+          "name": "삼성화재",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 85613.0,
+          "relative_volume": null,
+          "score": 60.734151074262634,
+          "signal": "장전 제외",
+          "event_summary": {
+            "score": 0.3150929625420121,
+            "direction": "중립",
+            "relevance": 0.41,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.9,
+            "event_count": 2,
+            "primary_event": {
+              "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801196",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801653",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801196",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": {
+            "expected_price": 520000.0,
+            "expected_change_rate": 0.39,
+            "expected_volume": 59.0,
+            "expected_trade_amount": 30680000.0,
+            "total_ask_volume": 17.0,
+            "total_bid_volume": 58.0,
+            "bid_ask_ratio": 3.411764705882353,
+            "order_imbalance": 0.5466666666666666
+          },
+          "has_error": true
+        },
+        {
+          "code": "001450",
+          "name": "현대해상",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 720470.0,
+          "relative_volume": null,
+          "score": 48.152328611407754,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 39500.0,
+            "expected_change_rate": 2.2,
+            "expected_volume": 270.0,
+            "expected_trade_amount": 10665000.0,
+            "total_ask_volume": 67.0,
+            "total_bid_volume": 96.0,
+            "bid_ask_ratio": 1.4328358208955223,
+            "order_imbalance": 0.17791411042944785
+          },
+          "has_error": true
+        },
+        {
+          "code": "005830",
+          "name": "DB손해보험",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 312106.0,
+          "relative_volume": null,
+          "score": 39.002783335014186,
+          "signal": "장전 제외",
+          "event_summary": {
+            "score": 0.0,
+            "direction": "중립",
+            "relevance": 0.41,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.95,
+            "event_count": 2,
+            "primary_event": {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801735",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "기타경영사항(자율공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801744",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801735",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": {
+            "expected_price": 157600.0,
+            "expected_change_rate": 0.06,
+            "expected_volume": 44.0,
+            "expected_trade_amount": 6934400.0,
+            "total_ask_volume": 14.0,
+            "total_bid_volume": 14.0,
+            "bid_ask_ratio": 1.0,
+            "order_imbalance": 0.0
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": -0.09,
+      "breadth": 0.26666666666666666,
+      "trading_value": 12001913000.0,
+      "score": 40.44098494640558,
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -5.56296724194929,
+        "consolidation_range": 6.990848362030944,
+        "down_volume_ratio": 1.4163325925894545,
+        "trend_breadth": 1.0,
+        "score": 55.608977147702454,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13825018356857013
+      },
+      "stocks": [
+        {
+          "code": "069640",
+          "name": "한세엠케이",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 6753.0,
+          "relative_volume": null,
+          "score": 38.520325524471815,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 1373.0,
+            "expected_change_rate": 1.33,
+            "expected_volume": 25.0,
+            "expected_trade_amount": 34325.0,
+            "total_ask_volume": 230.0,
+            "total_bid_volume": 679.0,
+            "bid_ask_ratio": 2.9521739130434783,
+            "order_imbalance": 0.49394939493949397
+          },
+          "has_error": true
+        },
+        {
+          "code": "070960",
+          "name": "모나용평",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 19222.0,
+          "relative_volume": null,
+          "score": 38.36590902600142,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 0.0,
+            "expected_change_rate": 0.0,
+            "expected_volume": 0.0,
+            "expected_trade_amount": 0.0,
+            "total_ask_volume": 260.0,
+            "total_bid_volume": 2189.0,
+            "bid_ask_ratio": 8.419230769230769,
+            "order_imbalance": 0.7876684360963658
+          },
+          "has_error": true
+        },
+        {
+          "code": "081660",
+          "name": "미스토홀딩스",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 104869.0,
+          "relative_volume": null,
+          "score": 27.605726111185614,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 30150.0,
+            "expected_change_rate": -0.33,
+            "expected_volume": 9.0,
+            "expected_trade_amount": 271350.0,
+            "total_ask_volume": 107.0,
+            "total_bid_volume": 67.0,
+            "bid_ask_ratio": 0.6261682242990654,
+            "order_imbalance": -0.22988505747126436
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 9,
+  "telegram_text": "⏱️ 2026-12-17 08:55 장전 중간확정\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 강도 58/100\n   등락 +0.89% · 확산도 49%\n   3개월 고점상승 +36.3% · 고점대비 -13.5%\n   15일 변동폭 11.7% · 하락거래대금비 0.64 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 41거래일 · 현재/고점 0.13배\n   1) 한미약품(128940) · 장전 제외 58\n     예상 +0.00% · 체결가 450,000원 · 거래량 62주\n     매수/매도 잔량비 6.00배\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n     핵심 공시: 주주명부폐쇄기간또는기준일설정\n   2) 유한양행(000100) · 장전 제외 42\n     예상 +0.67% · 체결가 75,300원 · 거래량 66주\n     매수/매도 잔량비 2.47배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) SK바이오사이언스(302440) · 장전 제외 31\n     예상 -0.13% · 체결가 37,100원 · 거래량 6주\n     매수/매도 잔량비 0.67배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 손해보험 · 강도 66/100\n   등락 +1.90% · 확산도 88%\n   3개월 고점상승 +30.6% · 고점대비 -6.7%\n   15일 변동폭 6.4% · 하락거래대금비 0.96 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 37거래일 · 현재/고점 0.30배\n   1) 삼성화재(000810) · 장전 제외 61\n     예상 +0.39% · 체결가 520,000원 · 거래량 59주\n     매수/매도 잔량비 3.41배\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n     핵심 공시: 기타경영사항(자율공시)              (배당기준일 변경 안내)\n   2) 현대해상(001450) · 장전 제외 48\n     예상 +2.20% · 체결가 39,500원 · 거래량 270주\n     매수/매도 잔량비 1.43배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) DB손해보험(005830) · 장전 제외 39\n     예상 +0.06% · 체결가 157,600원 · 거래량 44주\n     매수/매도 잔량비 1.00배\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n     핵심 공시: 주주명부폐쇄기간또는기준일설정\n\n3. 골프 · 강도 40/100\n   등락 -0.09% · 확산도 27%\n   3개월 고점상승 +23.8% · 고점대비 -5.6%\n   15일 변동폭 7.0% · 하락거래대금비 1.42 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 41거래일 · 현재/고점 0.14배\n   1) 한세엠케이(069640) · 장전 제외 39\n     예상 +1.33% · 체결가 1,373원 · 거래량 25주\n     매수/매도 잔량비 2.95배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 모나용평(070960) · 장전 제외 38\n     예상 +0.00% · 체결가 0원 · 거래량 0주\n     매수/매도 잔량비 8.42배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 미스토홀딩스(081660) · 장전 제외 28\n     예상 -0.33% · 체결가 30,150원 · 거래량 9주\n     매수/매도 잔량비 0.63배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 9건\n※ 동시호가 예상체결 데이터는 09:00 전 바뀔 수 있으며 09:10 최종 확인 전 중간 신호입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
