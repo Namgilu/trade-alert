@@ -1,0 +1,459 @@
+{
+  "version": 2,
+  "market_date": "2026-12-16",
+  "generated_at": "2026-12-16T09:10:29.318800+09:00",
+  "mode": "confirmation",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 36.26368784013043,
+        "drawdown": -13.5160019035529,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.6355883544677129,
+        "trend_breadth": 1.0,
+        "score": 89.12692426919676,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13014938235594797
+      },
+      "stocks": [
+        {
+          "code": "064550",
+          "name": "바이오니아",
+          "change_rate": -0.57,
+          "trade_amount": 158750000.0,
+          "trade_volume": 22614.0,
+          "previous_volume": 134811.0,
+          "relative_volume": 0.16774595544873935,
+          "score": 43.56200833755327,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": 0.12683385,
+            "direction": "중립",
+            "relevance": 0.3,
+            "confirmed": 0.83,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.99,
+            "event_count": 1,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900128",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "950130",
+          "name": "엑세스바이오",
+          "change_rate": 0.39,
+          "trade_amount": 36361000.0,
+          "trade_volume": 14280.0,
+          "previous_volume": 93923.0,
+          "relative_volume": 0.1520394365597351,
+          "score": 40.046126389315994,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "185490",
+          "name": "아이진",
+          "change_rate": 2.12,
+          "trade_amount": 923000.0,
+          "trade_volume": 532.0,
+          "previous_volume": 10875.0,
+          "relative_volume": 0.04891954022988506,
+          "score": 27.59465124027,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 34.48020435202614,
+        "drawdown": -9.020663216785785,
+        "consolidation_range": 4.817479728193419,
+        "down_volume_ratio": 0.8086430701899637,
+        "trend_breadth": 1.0,
+        "score": 69.00425763816395,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 35,
+        "turnover_cooldown_ratio": 0.36275630932490655
+      },
+      "stocks": [
+        {
+          "code": "001450",
+          "name": "현대해상",
+          "change_rate": -0.14,
+          "trade_amount": 824000000.0,
+          "trade_volume": 22743.0,
+          "previous_volume": 609473.0,
+          "relative_volume": 0.03731584500051684,
+          "score": 55.72989514702626,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": 0.15268175999999997,
+            "direction": "중립",
+            "relevance": 0.36,
+            "confirmed": 0.84,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.99,
+            "event_count": 1,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801244",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000370",
+          "name": "한화손해보험",
+          "change_rate": 0.48,
+          "trade_amount": 70000000.0,
+          "trade_volume": 11266.0,
+          "previous_volume": 212585.0,
+          "relative_volume": 0.0529952724792436,
+          "score": 28.653672936098456,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": 0.0,
+            "direction": "중립",
+            "relevance": 0.33,
+            "confirmed": 0.83,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.98,
+            "event_count": 1,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800115",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000540",
+          "name": "흥국화재",
+          "change_rate": -0.52,
+          "trade_amount": 1000000.0,
+          "trade_volume": 533.0,
+          "previous_volume": 33179.0,
+          "relative_volume": 0.01606437807046626,
+          "score": 14.077435023032075,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": -1.4518820562111732,
+            "direction": "중립",
+            "relevance": 0.77,
+            "confirmed": 0.9,
+            "event_type": "financing",
+            "horizon": "open",
+            "confidence": 0.34,
+            "event_count": 5,
+            "primary_event": {
+              "title": "특수관계인에대한사모사채발행의결",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000491",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "투자설명서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000020",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "효력발생안내( 2026.12.4. 제출 증권신고서(채무증권) )",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204100003",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "특수관계인에대한사모사채발행의결",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000491",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "[발행조건확정]증권신고서(채무증권)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000477",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000436",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "210",
+      "name": "자전거",
+      "change_rate": -0.61,
+      "breadth": 0.0,
+      "trading_value": 50936000.0,
+      "score": 28.23240501651869,
+      "pattern": {
+        "peak_return": 21.75827988241048,
+        "drawdown": -6.2500257288082395,
+        "consolidation_range": 11.396456351464114,
+        "down_volume_ratio": 0.07057615615718209,
+        "trend_breadth": 1.0,
+        "score": 65.47858224174824,
+        "turnover_spike_ratio": 90.34426511826682,
+        "days_since_turnover_spike": 11,
+        "turnover_cooldown_ratio": 0.004208625913271823
+      },
+      "stocks": [
+        {
+          "code": "065450",
+          "name": "빅텍",
+          "change_rate": -1.06,
+          "trade_amount": 50129000.0,
+          "trade_volume": 17890.0,
+          "previous_volume": 236904.0,
+          "relative_volume": 0.0755158207543984,
+          "score": 30.516658285244002,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "024950",
+          "name": "삼천리자전거",
+          "change_rate": -0.11,
+          "trade_amount": 831000.0,
+          "trade_volume": 189.0,
+          "previous_volume": 19952.0,
+          "relative_volume": 0.009472734562951083,
+          "score": 16.549934572403135,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": 4.5155349253673585,
+            "direction": "중립",
+            "relevance": 0.73,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.29,
+            "event_count": 4,
+            "primary_event": {
+              "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900738",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "신탁계약해지결과보고서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000500",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000177",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900738",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900723",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "123750",
+          "name": "알톤",
+          "change_rate": 0.0,
+          "trade_amount": 4000.0,
+          "trade_volume": 3.0,
+          "previous_volume": 5262.0,
+          "relative_volume": 0.0005701254275940707,
+          "score": 16.35039099893038,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": -0.79,
+      "breadth": 0.13333333333333333,
+      "trading_value": 555839000.0,
+      "score": 43.803328921843494,
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -5.56296724194929,
+        "consolidation_range": 6.990848362030944,
+        "down_volume_ratio": 1.4163325925894545,
+        "trend_breadth": 1.0,
+        "score": 57.71044357716464,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13825018356857013
+      },
+      "stocks": [
+        {
+          "code": "111710",
+          "name": "남화산업",
+          "change_rate": 0.17,
+          "trade_amount": 716000.0,
+          "trade_volume": 246.0,
+          "previous_volume": 10001.0,
+          "relative_volume": 0.0245975402459754,
+          "score": 21.598085059753455,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "070960",
+          "name": "모나용평",
+          "change_rate": 0.73,
+          "trade_amount": 0.0,
+          "trade_volume": 22.0,
+          "previous_volume": 73633.0,
+          "relative_volume": 0.00029877908003205086,
+          "score": 19.808960876738062,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": 0.0,
+            "direction": "중립",
+            "relevance": 0.35,
+            "confirmed": 0.82,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.98,
+            "event_count": 1,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801173",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "121440",
+          "name": "골프존홀딩스",
+          "change_rate": 0.0,
+          "trade_amount": 3554000.0,
+          "trade_volume": 406.0,
+          "previous_volume": 34409.0,
+          "relative_volume": 0.01179923857130402,
+          "score": 19.078658476668092,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": 3.5117509216461125,
+            "direction": "중립",
+            "relevance": 0.56,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.7,
+            "event_count": 1,
+            "primary_event": {
+              "title": "중간(분기)배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901393",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "중간(분기)배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901393",
+              "published_at": "2026-12-15T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 14,
+  "telegram_text": "🔔 2026-12-16 09:10 장초 최종확인\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +36.3% · 고점대비 -13.5%\n   15일 변동폭 11.7% · 하락거래대금비 0.64 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 41거래일 · 현재/고점 0.13배\n   1) 바이오니아(064550) · 신호 무효 44\n     등락 -0.57% · 거래대금 2억 · 전일거래량 대비 0.17배\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n   2) 엑세스바이오(950130) · 신호 무효 40\n     등락 +0.39% · 거래대금 0억 · 전일거래량 대비 0.15배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 아이진(185490) · 신호 무효 28\n     등락 +2.12% · 거래대금 0억 · 전일거래량 대비 0.05배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 손해보험 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +34.5% · 고점대비 -9.0%\n   15일 변동폭 4.8% · 하락거래대금비 0.81 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 35거래일 · 현재/고점 0.36배\n   1) 현대해상(001450) · 신호 무효 56\n     등락 -0.14% · 거래대금 8억 · 전일거래량 대비 0.04배\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n   2) 한화손해보험(000370) · 신호 무효 29\n     등락 +0.48% · 거래대금 1억 · 전일거래량 대비 0.05배\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n   3) 흥국화재(000540) · 신호 무효 14\n     등락 -0.52% · 거래대금 0억 · 전일거래량 대비 0.02배\n     이벤트: 중립 -1 · 자금조달 · 시초가\n     핵심 공시: 특수관계인에대한사모사채발행의결\n\n3. 자전거 · 강도 28/100\n   등락 -0.61% · 확산도 0%\n   3개월 고점상승 +21.8% · 고점대비 -6.3%\n   15일 변동폭 11.4% · 하락거래대금비 0.07 · 60일선 상회 100%\n   거래대금 최대 90.3배 · 폭발 후 11거래일 · 현재/고점 0.00배\n   1) 빅텍(065450) · 신호 무효 31\n     등락 -1.06% · 거래대금 1억 · 전일거래량 대비 0.08배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 삼천리자전거(024950) · 신호 무효 17\n     등락 -0.11% · 거래대금 0억 · 전일거래량 대비 0.01배\n     이벤트: 중립 +5 · 지분·경영권 · 단기\n     핵심 공시: 현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정\n   3) 알톤(123750) · 신호 무효 16\n     등락 +0.00% · 거래대금 0억 · 전일거래량 대비 0.00배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n4. 골프 · 강도 44/100\n   등락 -0.79% · 확산도 13%\n   3개월 고점상승 +23.8% · 고점대비 -5.6%\n   15일 변동폭 7.0% · 하락거래대금비 1.42 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 41거래일 · 현재/고점 0.14배\n   1) 남화산업(111710) · 신호 무효 22\n     등락 +0.17% · 거래대금 0억 · 전일거래량 대비 0.02배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 모나용평(070960) · 신호 무효 20\n     등락 +0.73% · 거래대금 0억 · 전일거래량 대비 0.00배\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n   3) 골프존홀딩스(121440) · 신호 무효 19\n     등락 +0.00% · 거래대금 0억 · 전일거래량 대비 0.01배\n     이벤트: 중립 +4 · 지분·경영권 · 단기\n     핵심 공시: 중간(분기)배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)\n\n⚠️ 일부 데이터 처리 실패: 14건\n※ 뉴스·공시·초기 수급을 결합한 참고 지표입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
