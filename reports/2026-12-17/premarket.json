@@ -1,0 +1,294 @@
+{
+  "version": 2,
+  "market_date": "2026-12-17",
+  "generated_at": "2026-12-17T07:30:45.976183+09:00",
+  "mode": "premarket",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": 0.89,
+      "breadth": 0.4878048780487805,
+      "trading_value": 89856397000.0,
+      "score": 83.26083572981725,
+      "pattern": {
+        "peak_return": 36.26368784013043,
+        "drawdown": -13.5160019035529,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.6355883544677129,
+        "trend_breadth": 1.0,
+        "score": 89.12692426919676,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13014938235594797
+      },
+      "stocks": [
+        {
+          "code": "185490",
+          "name": "아이진",
+          "change_rate": 3.06,
+          "trade_amount": 44342000.0,
+          "trade_volume": 26041.0,
+          "previous_volume": 10875.0,
+          "relative_volume": 2.3945747126436783,
+          "score": 57.63828585553124,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "285130",
+          "name": "SK케미칼",
+          "change_rate": 2.97,
+          "trade_amount": 2807000000.0,
+          "trade_volume": 59972.0,
+          "previous_volume": 35242.0,
+          "relative_volume": 1.7017195391861983,
+          "score": 57.499824317069695,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "261780",
+          "name": "아리바이오랩",
+          "change_rate": 1.35,
+          "trade_amount": 3805115000.0,
+          "trade_volume": 845651.0,
+          "previous_volume": 2896159.0,
+          "relative_volume": 0.2919905295254853,
+          "score": 55.039967735762005,
+          "signal": "장전 관심",
+          "event_summary": {
+            "score": 0.11800404,
+            "direction": "중립",
+            "relevance": 0.28,
+            "confirmed": 0.82,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.99,
+            "event_count": 1,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900371",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": 1.9,
+      "breadth": 0.875,
+      "trading_value": 134148000000.0,
+      "score": 56.764152686171826,
+      "pattern": {
+        "peak_return": 30.589582087753687,
+        "drawdown": -6.6894541807211105,
+        "consolidation_range": 6.405431580954368,
+        "down_volume_ratio": 0.95991173049562,
+        "trend_breadth": 1.0,
+        "score": 57.95782668961392,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 37,
+        "turnover_cooldown_ratio": 0.3029939893951397
+      },
+      "stocks": [
+        {
+          "code": "001450",
+          "name": "현대해상",
+          "change_rate": 6.0,
+          "trade_amount": 27251000000.0,
+          "trade_volume": 720470.0,
+          "previous_volume": 609473.0,
+          "relative_volume": 1.1821196345039076,
+          "score": 55.5371920176968,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000370",
+          "name": "한화손해보험",
+          "change_rate": 4.13,
+          "trade_amount": 3751000000.0,
+          "trade_volume": 579744.0,
+          "previous_volume": 212585.0,
+          "relative_volume": 2.727116212338594,
+          "score": 52.660268940773726,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "005830",
+          "name": "DB손해보험",
+          "change_rate": 3.16,
+          "trade_amount": 48510000000.0,
+          "trade_volume": 312106.0,
+          "previous_volume": 731049.0,
+          "relative_volume": 0.42692897466517293,
+          "score": 51.167961248466035,
+          "signal": "낮은 우선순위",
+          "event_summary": {
+            "score": 0.0,
+            "direction": "중립",
+            "relevance": 0.46,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.95,
+            "event_count": 2,
+            "primary_event": {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801735",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "기타경영사항(자율공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801744",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801735",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": -0.09,
+      "breadth": 0.26666666666666666,
+      "trading_value": 12001913000.0,
+      "score": 54.88180163183826,
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -5.56296724194929,
+        "consolidation_range": 6.990848362030944,
+        "down_volume_ratio": 1.4163325925894545,
+        "trend_breadth": 1.0,
+        "score": 55.608977147702454,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13825018356857013
+      },
+      "stocks": [
+        {
+          "code": "439270",
+          "name": "크리에이츠",
+          "change_rate": 1.8,
+          "trade_amount": 423479000.0,
+          "trade_volume": 83420.0,
+          "previous_volume": 143772.0,
+          "relative_volume": 0.5802242439417967,
+          "score": 49.86094741177783,
+          "signal": "낮은 우선순위",
+          "event_summary": {
+            "score": 4.56684225164683,
+            "direction": "중립",
+            "relevance": 0.67,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.37,
+            "event_count": 3,
+            "primary_event": {
+              "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900428",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "수시공시의무관련사항(공정공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900457",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900428",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900415",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "110790",
+          "name": "크리스에프앤씨",
+          "change_rate": 2.26,
+          "trade_amount": 14157000.0,
+          "trade_volume": 5240.0,
+          "previous_volume": 355.0,
+          "relative_volume": 14.76056338028169,
+          "score": 49.31275810026726,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "025980",
+          "name": "아난티",
+          "change_rate": 1.8,
+          "trade_amount": 6592270000.0,
+          "trade_volume": 1956942.0,
+          "previous_volume": 1122705.0,
+          "relative_volume": 1.7430598420778387,
+          "score": 48.605065792574955,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 9,
+  "telegram_text": "🌅 2026-12-17 07:30 3개월 조정 후보\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 강도 83/100\n   등락 +0.89% · 확산도 49%\n   3개월 고점상승 +36.3% · 고점대비 -13.5%\n   15일 변동폭 11.7% · 하락거래대금비 0.64 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 41거래일 · 현재/고점 0.13배\n   1) 아이진(185490) · 장전 관심 58 · 전일 +3.06%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) SK케미칼(285130) · 장전 관심 57 · 전일 +2.97%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 아리바이오랩(261780) · 장전 관심 55 · 전일 +1.35%\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n\n2. 손해보험 · 강도 57/100\n   등락 +1.90% · 확산도 88%\n   3개월 고점상승 +30.6% · 고점대비 -6.7%\n   15일 변동폭 6.4% · 하락거래대금비 0.96 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 37거래일 · 현재/고점 0.30배\n   1) 현대해상(001450) · 장전 관심 56 · 전일 +6.00%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 한화손해보험(000370) · 낮은 우선순위 53 · 전일 +4.13%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) DB손해보험(005830) · 낮은 우선순위 51 · 전일 +3.16%\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n     핵심 공시: 주주명부폐쇄기간또는기준일설정\n\n3. 골프 · 강도 55/100\n   등락 -0.09% · 확산도 27%\n   3개월 고점상승 +23.8% · 고점대비 -5.6%\n   15일 변동폭 7.0% · 하락거래대금비 1.42 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 41거래일 · 현재/고점 0.14배\n   1) 크리에이츠(439270) · 낮은 우선순위 50 · 전일 +1.80%\n     이벤트: 중립 +5 · 지분·경영권 · 단기\n     핵심 공시: 현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정\n   2) 크리스에프앤씨(110790) · 낮은 우선순위 49 · 전일 +2.26%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 아난티(025980) · 낮은 우선순위 49 · 전일 +1.80%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 9건\n※ 3개월 가격·거래량 패턴과 뉴스·공시를 결합한 후보이며 09:10 최종확인 전에는 거래 신호가 아닙니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
