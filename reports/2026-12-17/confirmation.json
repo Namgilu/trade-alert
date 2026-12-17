@@ -1,0 +1,271 @@
+{
+  "version": 2,
+  "market_date": "2026-12-17",
+  "generated_at": "2026-12-17T09:10:32.566220+09:00",
+  "mode": "confirmation",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": 1.24,
+      "breadth": 0.5853658536585366,
+      "trading_value": 3163467000.0,
+      "score": 53.347322729673195,
+      "pattern": {
+        "peak_return": 36.26368784013043,
+        "drawdown": -13.5160019035529,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.6355883544677129,
+        "trend_breadth": 1.0,
+        "score": 89.12692426919676,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13014938235594797
+      },
+      "stocks": [
+        {
+          "code": "128940",
+          "name": "한미약품",
+          "change_rate": 3.67,
+          "trade_amount": 1598000000.0,
+          "trade_volume": 3474.0,
+          "previous_volume": 58025.0,
+          "relative_volume": 0.0598707453683757,
+          "score": 48.796627021690604,
+          "signal": "관망",
+          "event_summary": {
+            "score": 0.37284540174910613,
+            "direction": "중립",
+            "relevance": 0.46,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.95,
+            "event_count": 2,
+            "primary_event": {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801600",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "기타경영사항(자율공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801629",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801600",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "389470",
+          "name": "인벤티지랩",
+          "change_rate": 3.46,
+          "trade_amount": 111504000.0,
+          "trade_volume": 4753.0,
+          "previous_volume": 20220.0,
+          "relative_volume": 0.2350642927794263,
+          "score": 46.31303124998562,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "950130",
+          "name": "엑세스바이오",
+          "change_rate": 5.05,
+          "trade_amount": 14336000.0,
+          "trade_volume": 5559.0,
+          "previous_volume": 98020.0,
+          "relative_volume": 0.05671291573148337,
+          "score": 37.77958455524375,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "164",
+      "name": "손해보험",
+      "change_rate": 4.11,
+      "breadth": 1.0,
+      "trading_value": 12218000000.0,
+      "score": 75.65775156343126,
+      "pattern": {
+        "peak_return": 30.589582087753687,
+        "drawdown": -6.6894541807211105,
+        "consolidation_range": 6.405431580954368,
+        "down_volume_ratio": 0.95991173049562,
+        "trend_breadth": 1.0,
+        "score": 57.95782668961392,
+        "turnover_spike_ratio": 2.2137279468891884,
+        "days_since_turnover_spike": 37,
+        "turnover_cooldown_ratio": 0.3029939893951397
+      },
+      "stocks": [
+        {
+          "code": "001450",
+          "name": "현대해상",
+          "change_rate": 10.74,
+          "trade_amount": 3829000000.0,
+          "trade_volume": 90750.0,
+          "previous_volume": 720470.0,
+          "relative_volume": 0.12595944314128277,
+          "score": 88.84866273451469,
+          "signal": "거래 확인",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "000370",
+          "name": "한화손해보험",
+          "change_rate": 9.65,
+          "trade_amount": 1916000000.0,
+          "trade_volume": 274384.0,
+          "previous_volume": 579744.0,
+          "relative_volume": 0.4732847601700061,
+          "score": 73.3213585990109,
+          "signal": "관심 유지",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "005830",
+          "name": "DB손해보험",
+          "change_rate": 3.81,
+          "trade_amount": 2713000000.0,
+          "trade_volume": 16723.0,
+          "previous_volume": 312106.0,
+          "relative_volume": 0.05358115512037577,
+          "score": 59.689557647020635,
+          "signal": "관망",
+          "event_summary": {
+            "score": 0.32421339282530964,
+            "direction": "중립",
+            "relevance": 0.4,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "short_term",
+            "confidence": 0.95,
+            "event_count": 2,
+            "primary_event": {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801735",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "기타경영사항(자율공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801744",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주주명부폐쇄기간또는기준일설정",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801735",
+              "published_at": "2026-12-16T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -5.56296724194929,
+        "consolidation_range": 6.990848362030944,
+        "down_volume_ratio": 1.4163325925894545,
+        "trend_breadth": 1.0,
+        "score": 55.608977147702454,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13825018356857013
+      },
+      "stocks": [
+        {
+          "code": "025980",
+          "name": "아난티",
+          "change_rate": 2.23,
+          "trade_amount": 688632000.0,
+          "trade_volume": 199159.0,
+          "previous_volume": 1956942.0,
+          "relative_volume": 0.10177051747062509,
+          "score": 47.95731061595933,
+          "signal": "관망",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "100120",
+          "name": "뷰웍스",
+          "change_rate": 1.8,
+          "trade_amount": 22973000.0,
+          "trade_volume": 811.0,
+          "previous_volume": 15695.0,
+          "relative_volume": 0.05167250716788786,
+          "score": 27.908080224621344,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "111710",
+          "name": "남화산업",
+          "change_rate": 2.47,
+          "trade_amount": 152000.0,
+          "trade_volume": 54.0,
+          "previous_volume": 6229.0,
+          "relative_volume": 0.008669128270990529,
+          "score": 18.723981900452493,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 11,
+  "telegram_text": "🔔 2026-12-17 09:10 장초 최종확인\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 강도 53/100\n   등락 +1.24% · 확산도 59%\n   3개월 고점상승 +36.3% · 고점대비 -13.5%\n   15일 변동폭 11.7% · 하락거래대금비 0.64 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 41거래일 · 현재/고점 0.13배\n   1) 한미약품(128940) · 관망 49\n     등락 +3.67% · 거래대금 16억 · 전일거래량 대비 0.06배\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n     핵심 공시: 주주명부폐쇄기간또는기준일설정\n   2) 인벤티지랩(389470) · 신호 무효 46\n     등락 +3.46% · 거래대금 1억 · 전일거래량 대비 0.24배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 엑세스바이오(950130) · 신호 무효 38\n     등락 +5.05% · 거래대금 0억 · 전일거래량 대비 0.06배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 손해보험 · 강도 76/100\n   등락 +4.11% · 확산도 100%\n   3개월 고점상승 +30.6% · 고점대비 -6.7%\n   15일 변동폭 6.4% · 하락거래대금비 0.96 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 37거래일 · 현재/고점 0.30배\n   1) 현대해상(001450) · 거래 확인 89\n     등락 +10.74% · 거래대금 38억 · 전일거래량 대비 0.13배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 한화손해보험(000370) · 관심 유지 73\n     등락 +9.65% · 거래대금 19억 · 전일거래량 대비 0.47배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) DB손해보험(005830) · 관망 60\n     등락 +3.81% · 거래대금 27억 · 전일거래량 대비 0.05배\n     이벤트: 중립 +0 · 지분·경영권 · 단기\n     핵심 공시: 주주명부폐쇄기간또는기준일설정\n\n3. 골프 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +23.8% · 고점대비 -5.6%\n   15일 변동폭 7.0% · 하락거래대금비 1.42 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 41거래일 · 현재/고점 0.14배\n   1) 아난티(025980) · 관망 48\n     등락 +2.23% · 거래대금 7억 · 전일거래량 대비 0.10배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 뷰웍스(100120) · 신호 무효 28\n     등락 +1.80% · 거래대금 0억 · 전일거래량 대비 0.05배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 남화산업(111710) · 신호 무효 19\n     등락 +2.47% · 거래대금 0억 · 전일거래량 대비 0.01배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 11건\n※ 뉴스·공시·초기 수급을 결합한 참고 지표입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
