@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "market_date": "2026-12-18",
+  "generated_at": "2026-12-18T08:50:32.005516+09:00",
+  "mode": "preopen",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": 0.89,
+      "breadth": 0.4878048780487805,
+      "trading_value": 89856397000.0,
+      "score": 76.27816882734267,
+      "pattern": {
+        "peak_return": 36.26368784013043,
+        "drawdown": -13.5160019035529,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.6355883544677129,
+        "trend_breadth": 1.0,
+        "score": 89.12692426919676,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13014938235594797
+      },
+      "stocks": [
+        {
+          "code": "302440",
+          "name": "SK바이오사이언스",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 59866.0,
+          "relative_volume": null,
+          "score": 64.29571525939974,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 37700.0,
+            "expected_change_rate": 0.94,
+            "expected_volume": 835.0,
+            "expected_trade_amount": 31479500.0,
+            "total_ask_volume": 20.0,
+            "total_bid_volume": 87.0,
+            "bid_ask_ratio": 4.35,
+            "order_imbalance": 0.6261682242990654
+          },
+          "has_error": true
+        },
+        {
+          "code": "000100",
+          "name": "유한양행",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 133563.0,
+          "relative_volume": null,
+          "score": 58.42401257873889,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 75300.0,
+            "expected_change_rate": 0.53,
+            "expected_volume": 291.0,
+            "expected_trade_amount": 21912300.0,
+            "total_ask_volume": 41.0,
+            "total_bid_volume": 277.0,
+            "bid_ask_ratio": 6.7560975609756095,
+            "order_imbalance": 0.7421383647798742
+          },
+          "has_error": true
+        },
+        {
+          "code": "128940",
+          "name": "한미약품",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 45373.0,
+          "relative_volume": null,
+          "score": 51.22054896921454,
+          "signal": "장전 제외",
+          "event_summary": {
+            "score": -0.2612969332745799,
+            "direction": "중립",
+            "relevance": 0.72,
+            "confirmed": 0.9,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.85,
+            "event_count": 1,
+            "primary_event": {
+              "title": "대표이사(대표집행임원)변경(안내공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800351",
+              "published_at": "2026-12-17T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "대표이사(대표집행임원)변경(안내공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800351",
+              "published_at": "2026-12-17T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": {
+            "expected_price": 467000.0,
+            "expected_change_rate": 0.97,
+            "expected_volume": 29.0,
+            "expected_trade_amount": 13543000.0,
+            "total_ask_volume": 6.0,
+            "total_bid_volume": 16.0,
+            "bid_ask_ratio": 2.6666666666666665,
+            "order_imbalance": 0.45454545454545453
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "496",
+      "name": "골프",
+      "change_rate": -0.09,
+      "breadth": 0.26666666666666666,
+      "trading_value": 12001913000.0,
+      "score": 53.25032256961287,
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -5.56296724194929,
+        "consolidation_range": 6.990848362030944,
+        "down_volume_ratio": 1.4163325925894545,
+        "trend_breadth": 1.0,
+        "score": 55.608977147702454,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13825018356857013
+      },
+      "stocks": [
+        {
+          "code": "069640",
+          "name": "한세엠케이",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 45619.0,
+          "relative_volume": null,
+          "score": 38.44574241431319,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 1400.0,
+            "expected_change_rate": 5.74,
+            "expected_volume": 1688.0,
+            "expected_trade_amount": 2363200.0,
+            "total_ask_volume": 7071.0,
+            "total_bid_volume": 495.0,
+            "bid_ask_ratio": 0.07000424268137463,
+            "order_imbalance": -0.8691514670896114
+          },
+          "has_error": true
+        },
+        {
+          "code": "070960",
+          "name": "모나용평",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 23570.0,
+          "relative_volume": null,
+          "score": 37.42759460531648,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 1780.0,
+            "expected_change_rate": 2.36,
+            "expected_volume": 20.0,
+            "expected_trade_amount": 35600.0,
+            "total_ask_volume": 243.0,
+            "total_bid_volume": 223.0,
+            "bid_ask_ratio": 0.9176954732510288,
+            "order_imbalance": -0.04291845493562232
+          },
+          "has_error": true
+        },
+        {
+          "code": "081660",
+          "name": "미스토홀딩스",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 93682.0,
+          "relative_volume": null,
+          "score": 33.95445847960993,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 29750.0,
+            "expected_change_rate": 1.54,
+            "expected_volume": 77.0,
+            "expected_trade_amount": 2290750.0,
+            "total_ask_volume": 2098.0,
+            "total_bid_volume": 1023.0,
+            "bid_ask_ratio": 0.48760724499523356,
+            "order_imbalance": -0.34444088433194486
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 6,
+  "telegram_text": "⏱️ 2026-12-18 08:55 장전 중간확정\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 강도 76/100\n   등락 +0.89% · 확산도 49%\n   3개월 고점상승 +36.3% · 고점대비 -13.5%\n   15일 변동폭 11.7% · 하락거래대금비 0.64 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 41거래일 · 현재/고점 0.13배\n   1) SK바이오사이언스(302440) · 장전 제외 64\n     예상 +0.94% · 체결가 37,700원 · 거래량 835주\n     매수/매도 잔량비 4.35배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 유한양행(000100) · 장전 제외 58\n     예상 +0.53% · 체결가 75,300원 · 거래량 291주\n     매수/매도 잔량비 6.76배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 한미약품(128940) · 장전 제외 51\n     예상 +0.97% · 체결가 467,000원 · 거래량 29주\n     매수/매도 잔량비 2.67배\n     이벤트: 중립 -0 · 지분·경영권 · 시초가\n     핵심 공시: 대표이사(대표집행임원)변경(안내공시)\n\n2. 골프 · 강도 53/100\n   등락 -0.09% · 확산도 27%\n   3개월 고점상승 +23.8% · 고점대비 -5.6%\n   15일 변동폭 7.0% · 하락거래대금비 1.42 · 60일선 상회 100%\n   거래대금 최대 4.3배 · 폭발 후 41거래일 · 현재/고점 0.14배\n   1) 한세엠케이(069640) · 장전 제외 38\n     예상 +5.74% · 체결가 1,400원 · 거래량 1,688주\n     매수/매도 잔량비 0.07배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 모나용평(070960) · 장전 제외 37\n     예상 +2.36% · 체결가 1,780원 · 거래량 20주\n     매수/매도 잔량비 0.92배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 미스토홀딩스(081660) · 장전 제외 34\n     예상 +1.54% · 체결가 29,750원 · 거래량 77주\n     매수/매도 잔량비 0.49배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 6건\n※ 동시호가 예상체결 데이터는 09:00 전 바뀔 수 있으며 09:10 최종 확인 전 중간 신호입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
