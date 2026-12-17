@@ -1,0 +1,74 @@
+{
+  "version": 4,
+  "market_date": "2026-12-18",
+  "candidates": [
+    {
+      "theme": {
+        "id": "108",
+        "name": "백신/진단시약/방역(신종플루, AI 등)",
+        "change_rate": 0.89,
+        "breadth": 0.4878048780487805,
+        "trading_value": 89856397000.0,
+        "stocks": [
+          {
+            "code": "950130",
+            "name": "엑세스바이오"
+          },
+          {
+            "code": "261780",
+            "name": "아리바이오랩"
+          },
+          {
+            "code": "128940",
+            "name": "한미약품"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 36.26368784013043,
+        "drawdown": -13.5160019035529,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.6355883544677129,
+        "trend_breadth": 1.0,
+        "score": 89.12692426919676,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13014938235594797
+      }
+    },
+    {
+      "theme": {
+        "id": "496",
+        "name": "골프",
+        "change_rate": -0.09,
+        "breadth": 0.26666666666666666,
+        "trading_value": 12001913000.0,
+        "stocks": [
+          {
+            "code": "019010",
+            "name": "베뉴지"
+          },
+          {
+            "code": "122450",
+            "name": "KX"
+          },
+          {
+            "code": "069640",
+            "name": "한세엠케이"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 23.790455073663953,
+        "drawdown": -5.56296724194929,
+        "consolidation_range": 6.990848362030944,
+        "down_volume_ratio": 1.4163325925894545,
+        "trend_breadth": 1.0,
+        "score": 55.608977147702454,
+        "turnover_spike_ratio": 4.3078132579860196,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.13825018356857013
+      }
+    }
+  ]
+}
