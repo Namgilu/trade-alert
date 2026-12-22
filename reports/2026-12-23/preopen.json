@@ -1,0 +1,201 @@
+{
+  "version": 2,
+  "market_date": "2026-12-23",
+  "generated_at": "2026-12-23T08:50:38.231539+09:00",
+  "mode": "preopen",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": 0.34,
+      "breadth": 0.5121951219512195,
+      "trading_value": 117315839000.0,
+      "score": 42.21027903478175,
+      "pattern": {
+        "peak_return": 29.257842706961767,
+        "drawdown": -13.221956310024973,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.692972005693584,
+        "trend_breadth": 1.0,
+        "score": 87.866089432821,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 42,
+        "turnover_cooldown_ratio": 0.11815707173416036
+      },
+      "stocks": [
+        {
+          "code": "000100",
+          "name": "유한양행",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 126903.0,
+          "relative_volume": null,
+          "score": 36.82038789861682,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 75600.0,
+            "expected_change_rate": -0.13,
+            "expected_volume": 133.0,
+            "expected_trade_amount": 10054800.0,
+            "total_ask_volume": 104.0,
+            "total_bid_volume": 111.0,
+            "bid_ask_ratio": 1.0673076923076923,
+            "order_imbalance": 0.03255813953488372
+          },
+          "has_error": true
+        },
+        {
+          "code": "302440",
+          "name": "SK바이오사이언스",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 58437.0,
+          "relative_volume": null,
+          "score": 33.07954875028298,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 37500.0,
+            "expected_change_rate": 0.0,
+            "expected_volume": 3.0,
+            "expected_trade_amount": 112500.0,
+            "total_ask_volume": 137.0,
+            "total_bid_volume": 220.0,
+            "bid_ask_ratio": 1.6058394160583942,
+            "order_imbalance": 0.23249299719887956
+          },
+          "has_error": true
+        },
+        {
+          "code": "128940",
+          "name": "한미약품",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 34289.0,
+          "relative_volume": null,
+          "score": 31.135148303125895,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 449500.0,
+            "expected_change_rate": 0.0,
+            "expected_volume": 3.0,
+            "expected_trade_amount": 1348500.0,
+            "total_ask_volume": 14.0,
+            "total_bid_volume": 13.0,
+            "bid_ask_ratio": 0.9285714285714286,
+            "order_imbalance": -0.037037037037037035
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "470",
+      "name": "마이크로바이옴",
+      "change_rate": 0.77,
+      "breadth": 0.4444444444444444,
+      "trading_value": 103690569000.0,
+      "score": 43.048424572872335,
+      "pattern": {
+        "peak_return": 25.572929100023867,
+        "drawdown": -5.110738789816727,
+        "consolidation_range": 11.512247359763371,
+        "down_volume_ratio": 0.7720498022894603,
+        "trend_breadth": 1.0,
+        "score": 34.3158000704918,
+        "turnover_spike_ratio": 2.0253869264738418,
+        "days_since_turnover_spike": 0,
+        "turnover_cooldown_ratio": 0.29048817351942585
+      },
+      "stocks": [
+        {
+          "code": "051900",
+          "name": "LG생활건강",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 42235.0,
+          "relative_volume": null,
+          "score": 55.38318961185677,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 231000.0,
+            "expected_change_rate": -1.7,
+            "expected_volume": 143.0,
+            "expected_trade_amount": 33033000.0,
+            "total_ask_volume": 34.0,
+            "total_bid_volume": 398.0,
+            "bid_ask_ratio": 11.705882352941176,
+            "order_imbalance": 0.8425925925925926
+          },
+          "has_error": true
+        },
+        {
+          "code": "090430",
+          "name": "아모레퍼시픽",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 77624.0,
+          "relative_volume": null,
+          "score": 39.07779097375694,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 136200.0,
+            "expected_change_rate": -0.29,
+            "expected_volume": 24.0,
+            "expected_trade_amount": 3268800.0,
+            "total_ask_volume": 9.0,
+            "total_bid_volume": 50.0,
+            "bid_ask_ratio": 5.555555555555555,
+            "order_imbalance": 0.6949152542372882
+          },
+          "has_error": true
+        },
+        {
+          "code": "024720",
+          "name": "콜마홀딩스",
+          "change_rate": null,
+          "trade_amount": null,
+          "trade_volume": null,
+          "previous_volume": 18667.0,
+          "relative_volume": null,
+          "score": 23.865210753472766,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 10280.0,
+            "expected_change_rate": 0.88,
+            "expected_volume": 12.0,
+            "expected_trade_amount": 123360.0,
+            "total_ask_volume": 744.0,
+            "total_bid_volume": 37.0,
+            "bid_ask_ratio": 0.04973118279569892,
+            "order_imbalance": -0.9052496798975672
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 6,
+  "telegram_text": "⏱️ 2026-12-23 08:55 장전 중간확정\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 강도 42/100\n   등락 +0.34% · 확산도 51%\n   3개월 고점상승 +29.3% · 고점대비 -13.2%\n   15일 변동폭 11.7% · 하락거래대금비 0.69 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 42거래일 · 현재/고점 0.12배\n   1) 유한양행(000100) · 장전 제외 37\n     예상 -0.13% · 체결가 75,600원 · 거래량 133주\n     매수/매도 잔량비 1.07배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) SK바이오사이언스(302440) · 장전 제외 33\n     예상 +0.00% · 체결가 37,500원 · 거래량 3주\n     매수/매도 잔량비 1.61배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 한미약품(128940) · 장전 제외 31\n     예상 +0.00% · 체결가 449,500원 · 거래량 3주\n     매수/매도 잔량비 0.93배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 마이크로바이옴 · 강도 43/100\n   등락 +0.77% · 확산도 44%\n   3개월 고점상승 +25.6% · 고점대비 -5.1%\n   15일 변동폭 11.5% · 하락거래대금비 0.77 · 60일선 상회 100%\n   거래대금 최대 2.0배 · 폭발 후 0거래일 · 현재/고점 0.29배\n   1) LG생활건강(051900) · 장전 제외 55\n     예상 -1.70% · 체결가 231,000원 · 거래량 143주\n     매수/매도 잔량비 11.71배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 아모레퍼시픽(090430) · 장전 제외 39\n     예상 -0.29% · 체결가 136,200원 · 거래량 24주\n     매수/매도 잔량비 5.56배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 콜마홀딩스(024720) · 장전 제외 24\n     예상 +0.88% · 체결가 10,280원 · 거래량 12주\n     매수/매도 잔량비 0.05배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 6건\n※ 동시호가 예상체결 데이터는 09:00 전 바뀔 수 있으며 09:10 최종 확인 전 중간 신호입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
