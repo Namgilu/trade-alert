@@ -1,0 +1,147 @@
+{
+  "version": 2,
+  "market_date": "2026-12-23",
+  "generated_at": "2026-12-23T09:10:42.825286+09:00",
+  "mode": "confirmation",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 29.257842706961767,
+        "drawdown": -13.221956310024973,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.692972005693584,
+        "trend_breadth": 1.0,
+        "score": 87.866089432821,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 42,
+        "turnover_cooldown_ratio": 0.11815707173416036
+      },
+      "stocks": [
+        {
+          "code": "041960",
+          "name": "코미팜",
+          "change_rate": 1.14,
+          "trade_amount": 80563000.0,
+          "trade_volume": 9173.0,
+          "previous_volume": 87437.0,
+          "relative_volume": 0.1049098207852511,
+          "score": 75.14027149321267,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "185490",
+          "name": "아이진",
+          "change_rate": 1.76,
+          "trade_amount": 16110000.0,
+          "trade_volume": 9222.0,
+          "previous_volume": 21269.0,
+          "relative_volume": 0.43358879119845783,
+          "score": 48.02565978525743,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "950130",
+          "name": "엑세스바이오",
+          "change_rate": 0.68,
+          "trade_amount": 24805000.0,
+          "trade_volume": 8558.0,
+          "previous_volume": 143611.0,
+          "relative_volume": 0.059591535467338856,
+          "score": 38.613420861448425,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "470",
+      "name": "마이크로바이옴",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 25.572929100023867,
+        "drawdown": -5.110738789816727,
+        "consolidation_range": 11.512247359763371,
+        "down_volume_ratio": 0.7720498022894603,
+        "trend_breadth": 1.0,
+        "score": 34.3158000704918,
+        "turnover_spike_ratio": 2.0253869264738418,
+        "days_since_turnover_spike": 0,
+        "turnover_cooldown_ratio": 0.29048817351942585
+      },
+      "stocks": [
+        {
+          "code": "024720",
+          "name": "콜마홀딩스",
+          "change_rate": 1.86,
+          "trade_amount": 12000000.0,
+          "trade_volume": 1210.0,
+          "previous_volume": 18667.0,
+          "relative_volume": 0.0648202710665881,
+          "score": 36.51020738059091,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "187420",
+          "name": "HLB제넥스",
+          "change_rate": 2.26,
+          "trade_amount": 1000.0,
+          "trade_volume": 1.0,
+          "previous_volume": 45575.0,
+          "relative_volume": 2.1941854086670324e-05,
+          "score": 18.34389140271493,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "180400",
+          "name": "DXVX",
+          "change_rate": 1.26,
+          "trade_amount": 197000.0,
+          "trade_volume": 109.0,
+          "previous_volume": 20814.0,
+          "relative_volume": 0.0052368598058998754,
+          "score": 16.619804021545026,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 8,
+  "telegram_text": "🔔 2026-12-23 09:10 장초 최종확인\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +29.3% · 고점대비 -13.2%\n   15일 변동폭 11.7% · 하락거래대금비 0.69 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 42거래일 · 현재/고점 0.12배\n   1) 코미팜(041960) · 신호 무효 75\n     등락 +1.14% · 거래대금 1억 · 전일거래량 대비 0.10배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 아이진(185490) · 신호 무효 48\n     등락 +1.76% · 거래대금 0억 · 전일거래량 대비 0.43배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 엑세스바이오(950130) · 신호 무효 39\n     등락 +0.68% · 거래대금 0억 · 전일거래량 대비 0.06배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 마이크로바이옴 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +25.6% · 고점대비 -5.1%\n   15일 변동폭 11.5% · 하락거래대금비 0.77 · 60일선 상회 100%\n   거래대금 최대 2.0배 · 폭발 후 0거래일 · 현재/고점 0.29배\n   1) 콜마홀딩스(024720) · 신호 무효 37\n     등락 +1.86% · 거래대금 0억 · 전일거래량 대비 0.06배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) HLB제넥스(187420) · 신호 무효 18\n     등락 +2.26% · 거래대금 0억 · 전일거래량 대비 0.00배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) DXVX(180400) · 신호 무효 17\n     등락 +1.26% · 거래대금 0억 · 전일거래량 대비 0.01배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 8건\n※ 뉴스·공시·초기 수급을 결합한 참고 지표입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
