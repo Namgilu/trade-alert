@@ -1,0 +1,74 @@
+{
+  "version": 4,
+  "market_date": "2026-12-25",
+  "candidates": [
+    {
+      "theme": {
+        "id": "108",
+        "name": "백신/진단시약/방역(신종플루, AI 등)",
+        "change_rate": 0.34,
+        "breadth": 0.5121951219512195,
+        "trading_value": 117315839000.0,
+        "stocks": [
+          {
+            "code": "072020",
+            "name": "중앙백신"
+          },
+          {
+            "code": "185750",
+            "name": "종근당"
+          },
+          {
+            "code": "261780",
+            "name": "아리바이오랩"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 29.257842706961767,
+        "drawdown": -13.221956310024973,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.692972005693584,
+        "trend_breadth": 1.0,
+        "score": 87.866089432821,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 42,
+        "turnover_cooldown_ratio": 0.11815707173416036
+      }
+    },
+    {
+      "theme": {
+        "id": "470",
+        "name": "마이크로바이옴",
+        "change_rate": 0.77,
+        "breadth": 0.4444444444444444,
+        "trading_value": 103690569000.0,
+        "stocks": [
+          {
+            "code": "180400",
+            "name": "DXVX"
+          },
+          {
+            "code": "063160",
+            "name": "종근당바이오"
+          },
+          {
+            "code": "024720",
+            "name": "콜마홀딩스"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 25.572929100023867,
+        "drawdown": -5.110738789816727,
+        "consolidation_range": 11.512247359763371,
+        "down_volume_ratio": 0.7720498022894603,
+        "trend_breadth": 1.0,
+        "score": 34.3158000704918,
+        "turnover_spike_ratio": 2.0253869264738418,
+        "days_since_turnover_spike": 0,
+        "turnover_cooldown_ratio": 0.29048817351942585
+      }
+    }
+  ]
+}
