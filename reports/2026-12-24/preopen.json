@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "market_date": "2026-12-24",
+  "generated_at": "2026-12-24T08:50:35.376837+09:00",
+  "mode": "preopen",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": 0.0,
+      "pattern": {
+        "peak_return": 29.257842706961767,
+        "drawdown": -13.221956310024973,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.692972005693584,
+        "trend_breadth": 1.0,
+        "score": 87.866089432821,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 42,
+        "turnover_cooldown_ratio": 0.11815707173416036
+      },
+      "stocks": [],
+      "data_error": true,
+      "summary_unavailable": false
+    },
+    {
+      "id": "470",
+      "name": "마이크로바이옴",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": 0.0,
+      "pattern": {
+        "peak_return": 25.572929100023867,
+        "drawdown": -5.110738789816727,
+        "consolidation_range": 11.512247359763371,
+        "down_volume_ratio": 0.7720498022894603,
+        "trend_breadth": 1.0,
+        "score": 34.3158000704918,
+        "turnover_spike_ratio": 2.0253869264738418,
+        "days_since_turnover_spike": 0,
+        "turnover_cooldown_ratio": 0.29048817351942585
+      },
+      "stocks": [],
+      "data_error": true,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 8,
+  "telegram_text": "⏱️ 2026-12-24 08:55 장전 중간확정\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 데이터 확인 실패\n   당일 추적 테마 유지 · 이번 단계 평가 불가\n\n2. 마이크로바이옴 · 데이터 확인 실패\n   당일 추적 테마 유지 · 이번 단계 평가 불가\n\n⚠️ 일부 데이터 처리 실패: 8건\n※ 동시호가 예상체결 데이터는 09:00 전 바뀔 수 있으며 09:10 최종 확인 전 중간 신호입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
