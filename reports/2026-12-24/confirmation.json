@@ -1,0 +1,147 @@
+{
+  "version": 2,
+  "market_date": "2026-12-24",
+  "generated_at": "2026-12-24T09:10:34.031523+09:00",
+  "mode": "confirmation",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 29.257842706961767,
+        "drawdown": -13.221956310024973,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.692972005693584,
+        "trend_breadth": 1.0,
+        "score": 87.866089432821,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 42,
+        "turnover_cooldown_ratio": 0.11815707173416036
+      },
+      "stocks": [
+        {
+          "code": "005250",
+          "name": "녹십자홀딩스",
+          "change_rate": 0.58,
+          "trade_amount": 92000000.0,
+          "trade_volume": 8814.0,
+          "previous_volume": 85912.0,
+          "relative_volume": 0.10259335133625105,
+          "score": 42.469782347311686,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "009290",
+          "name": "광동제약",
+          "change_rate": 1.25,
+          "trade_amount": 73000000.0,
+          "trade_volume": 10172.0,
+          "previous_volume": 187622.0,
+          "relative_volume": 0.05421539051923548,
+          "score": 30.25460559321318,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "285130",
+          "name": "SK케미칼",
+          "change_rate": 1.42,
+          "trade_amount": 36000000.0,
+          "trade_volume": 795.0,
+          "previous_volume": 25918.0,
+          "relative_volume": 0.030673663091287908,
+          "score": 22.926477158590966,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "470",
+      "name": "마이크로바이옴",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 25.572929100023867,
+        "drawdown": -5.110738789816727,
+        "consolidation_range": 11.512247359763371,
+        "down_volume_ratio": 0.7720498022894603,
+        "trend_breadth": 1.0,
+        "score": 34.3158000704918,
+        "turnover_spike_ratio": 2.0253869264738418,
+        "days_since_turnover_spike": 0,
+        "turnover_cooldown_ratio": 0.29048817351942585
+      },
+      "stocks": [
+        {
+          "code": "950200",
+          "name": "소마젠",
+          "change_rate": 2.99,
+          "trade_amount": 892326000.0,
+          "trade_volume": 201947.0,
+          "previous_volume": 983290.0,
+          "relative_volume": 0.20537888110323504,
+          "score": 78.48868778280543,
+          "signal": "거래 확인",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "187420",
+          "name": "HLB제넥스",
+          "change_rate": 0.49,
+          "trade_amount": 3660000.0,
+          "trade_volume": 2261.0,
+          "previous_volume": 20368.0,
+          "relative_volume": 0.11100746268656717,
+          "score": 38.81259556119905,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "180400",
+          "name": "DXVX",
+          "change_rate": 1.57,
+          "trade_amount": 47000.0,
+          "trade_volume": 26.0,
+          "previous_volume": 37546.0,
+          "relative_volume": 0.0006924838864326426,
+          "score": 17.095022624434392,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 8,
+  "telegram_text": "🔔 2026-12-24 09:10 장초 최종확인\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +29.3% · 고점대비 -13.2%\n   15일 변동폭 11.7% · 하락거래대금비 0.69 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 42거래일 · 현재/고점 0.12배\n   1) 녹십자홀딩스(005250) · 신호 무효 42\n     등락 +0.58% · 거래대금 1억 · 전일거래량 대비 0.10배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 광동제약(009290) · 신호 무효 30\n     등락 +1.25% · 거래대금 1억 · 전일거래량 대비 0.05배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) SK케미칼(285130) · 신호 무효 23\n     등락 +1.42% · 거래대금 0억 · 전일거래량 대비 0.03배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 마이크로바이옴 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +25.6% · 고점대비 -5.1%\n   15일 변동폭 11.5% · 하락거래대금비 0.77 · 60일선 상회 100%\n   거래대금 최대 2.0배 · 폭발 후 0거래일 · 현재/고점 0.29배\n   1) 소마젠(950200) · 거래 확인 78\n     등락 +2.99% · 거래대금 9억 · 전일거래량 대비 0.21배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) HLB제넥스(187420) · 신호 무효 39\n     등락 +0.49% · 거래대금 0억 · 전일거래량 대비 0.11배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) DXVX(180400) · 신호 무효 17\n     등락 +1.57% · 거래대금 0억 · 전일거래량 대비 0.00배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 8건\n※ 뉴스·공시·초기 수급을 결합한 참고 지표입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
