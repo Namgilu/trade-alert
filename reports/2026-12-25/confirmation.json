@@ -1,0 +1,170 @@
+{
+  "version": 2,
+  "market_date": "2026-12-25",
+  "generated_at": "2026-12-25T09:10:38.301373+09:00",
+  "mode": "confirmation",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 29.257842706961767,
+        "drawdown": -13.221956310024973,
+        "consolidation_range": 11.710102093736685,
+        "down_volume_ratio": 0.692972005693584,
+        "trend_breadth": 1.0,
+        "score": 87.866089432821,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 42,
+        "turnover_cooldown_ratio": 0.11815707173416036
+      },
+      "stocks": [
+        {
+          "code": "261780",
+          "name": "아리바이오랩",
+          "change_rate": -0.12,
+          "trade_amount": 7677653000.0,
+          "trade_volume": 1767848.0,
+          "previous_volume": 3100539.0,
+          "relative_volume": 0.5701744116103684,
+          "score": 72.85972850678733,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "185750",
+          "name": "종근당",
+          "change_rate": 0.0,
+          "trade_amount": 1058000000.0,
+          "trade_volume": 16523.0,
+          "previous_volume": 11117.0,
+          "relative_volume": 1.4862822703966898,
+          "score": 42.44339900339917,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "072020",
+          "name": "중앙백신",
+          "change_rate": 0.11,
+          "trade_amount": 62313000.0,
+          "trade_volume": 6714.0,
+          "previous_volume": 5844.0,
+          "relative_volume": 1.148870636550308,
+          "score": 37.98364952078922,
+          "signal": "신호 무효",
+          "event_summary": {
+            "score": -0.5795922600000002,
+            "direction": "중립",
+            "relevance": 0.39,
+            "confirmed": 0.83,
+            "event_type": "governance",
+            "horizon": "open",
+            "confidence": 0.87,
+            "event_count": 2,
+            "primary_event": null
+          },
+          "events": [
+            {
+              "title": "주식등의대량보유상황보고서(일반)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000568",
+              "published_at": "2026-12-24T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000552",
+              "published_at": "2026-12-24T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    },
+    {
+      "id": "470",
+      "name": "마이크로바이옴",
+      "change_rate": null,
+      "breadth": null,
+      "trading_value": null,
+      "score": null,
+      "pattern": {
+        "peak_return": 25.572929100023867,
+        "drawdown": -5.110738789816727,
+        "consolidation_range": 11.512247359763371,
+        "down_volume_ratio": 0.7720498022894603,
+        "trend_breadth": 1.0,
+        "score": 34.3158000704918,
+        "turnover_spike_ratio": 2.0253869264738418,
+        "days_since_turnover_spike": 0,
+        "turnover_cooldown_ratio": 0.29048817351942585
+      },
+      "stocks": [
+        {
+          "code": "180400",
+          "name": "DXVX",
+          "change_rate": 2.18,
+          "trade_amount": 50884000.0,
+          "trade_volume": 28181.0,
+          "previous_volume": 37546.0,
+          "relative_volume": 0.7505726309060885,
+          "score": 41.72850678733032,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "063160",
+          "name": "종근당바이오",
+          "change_rate": 0.88,
+          "trade_amount": 52000000.0,
+          "trade_volume": 4581.0,
+          "previous_volume": 7185.0,
+          "relative_volume": 0.6375782881002088,
+          "score": 39.38073008290472,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "024720",
+          "name": "콜마홀딩스",
+          "change_rate": -0.48,
+          "trade_amount": 348000000.0,
+          "trade_volume": 33353.0,
+          "previous_volume": 53208.0,
+          "relative_volume": 0.6268418282964968,
+          "score": 38.28897990570127,
+          "signal": "신호 무효",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": true
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 8,
+  "telegram_text": "🔔 2026-12-25 09:10 장초 최종확인\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +29.3% · 고점대비 -13.2%\n   15일 변동폭 11.7% · 하락거래대금비 0.69 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 42거래일 · 현재/고점 0.12배\n   1) 아리바이오랩(261780) · 신호 무효 73\n     등락 -0.12% · 거래대금 77억 · 전일거래량 대비 0.57배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 종근당(185750) · 신호 무효 42\n     등락 +0.00% · 거래대금 11억 · 전일거래량 대비 1.49배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 중앙백신(072020) · 신호 무효 38\n     등락 +0.11% · 거래대금 1억 · 전일거래량 대비 1.15배\n     이벤트: 중립 -1 · 지분·경영권 · 시초가\n\n2. 마이크로바이옴 · 종합점수 미제공\n   테마 전체 지표 미확보 · 종목 점수는 테마 가중치를 제외한 참고 평가\n   등락 - · 확산도 -\n   3개월 고점상승 +25.6% · 고점대비 -5.1%\n   15일 변동폭 11.5% · 하락거래대금비 0.77 · 60일선 상회 100%\n   거래대금 최대 2.0배 · 폭발 후 0거래일 · 현재/고점 0.29배\n   1) DXVX(180400) · 신호 무효 42\n     등락 +2.18% · 거래대금 1억 · 전일거래량 대비 0.75배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 종근당바이오(063160) · 신호 무효 39\n     등락 +0.88% · 거래대금 1억 · 전일거래량 대비 0.64배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 콜마홀딩스(024720) · 신호 무효 38\n     등락 -0.48% · 거래대금 3억 · 전일거래량 대비 0.63배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 8건\n※ 뉴스·공시·초기 수급을 결합한 참고 지표입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
