@@ -1,0 +1,176 @@
+{
+  "version": 4,
+  "market_date": "2026-12-30",
+  "candidates": [
+    {
+      "theme": {
+        "id": "108",
+        "name": "백신/진단시약/방역(신종플루, AI 등)",
+        "change_rate": 0.52,
+        "breadth": 0.4146341463414634,
+        "trading_value": 64280274000.0,
+        "stocks": [
+          {
+            "code": "261780",
+            "name": "아리바이오랩"
+          },
+          {
+            "code": "064550",
+            "name": "바이오니아"
+          },
+          {
+            "code": "389470",
+            "name": "인벤티지랩"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 28.268624522979934,
+        "drawdown": -12.7707104828371,
+        "consolidation_range": 8.861494490346388,
+        "down_volume_ratio": 0.6925272380549289,
+        "trend_breadth": 1.0,
+        "score": 77.70575112289276,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 43,
+        "turnover_cooldown_ratio": 0.09050072723856317
+      }
+    },
+    {
+      "theme": {
+        "id": "241",
+        "name": "바이오시밀러(복제 바이오의약품)",
+        "change_rate": 3.32,
+        "breadth": 0.8095238095238095,
+        "trading_value": 421886197000.0,
+        "stocks": [
+          {
+            "code": "000250",
+            "name": "삼천당제약"
+          },
+          {
+            "code": "196170",
+            "name": "알테오젠"
+          },
+          {
+            "code": "009420",
+            "name": "한올바이오파마"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 50.664765146984394,
+        "drawdown": -15.397218541056956,
+        "consolidation_range": 10.402352209929756,
+        "down_volume_ratio": 0.787530380938228,
+        "trend_breadth": 1.0,
+        "score": 77.43222261942049,
+        "turnover_spike_ratio": 2.299065651403375,
+        "days_since_turnover_spike": 40,
+        "turnover_cooldown_ratio": 0.19378058657853875
+      }
+    },
+    {
+      "theme": {
+        "id": "285",
+        "name": "마스크",
+        "change_rate": -0.13,
+        "breadth": 0.3181818181818182,
+        "trading_value": 10836192000.0,
+        "stocks": [
+          {
+            "code": "294140",
+            "name": "레몬"
+          },
+          {
+            "code": "047770",
+            "name": "코데즈컴바인"
+          },
+          {
+            "code": "001060",
+            "name": "JW중외제약"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 23.437469434065616,
+        "drawdown": -6.829784568740127,
+        "consolidation_range": 7.607495742545933,
+        "down_volume_ratio": 0.4680412703443598,
+        "trend_breadth": 1.0,
+        "score": 70.13718111056426,
+        "turnover_spike_ratio": 7.139764154146404,
+        "days_since_turnover_spike": 15,
+        "turnover_cooldown_ratio": 0.12198753656703491
+      }
+    },
+    {
+      "theme": {
+        "id": "513",
+        "name": "미용기기",
+        "change_rate": 2.26,
+        "breadth": 0.9473684210526315,
+        "trading_value": 87261109000.0,
+        "stocks": [
+          {
+            "code": "216080",
+            "name": "제테마"
+          },
+          {
+            "code": "086900",
+            "name": "메디톡스"
+          },
+          {
+            "code": "336570",
+            "name": "원텍"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 25.613223794622254,
+        "drawdown": -5.5515621321583275,
+        "consolidation_range": 18.64197481637624,
+        "down_volume_ratio": 0.6706190599723755,
+        "trend_breadth": 1.0,
+        "score": 36.56651912509891,
+        "turnover_spike_ratio": 2.230076807435463,
+        "days_since_turnover_spike": 6,
+        "turnover_cooldown_ratio": 0.34376484839890487
+      }
+    },
+    {
+      "theme": {
+        "id": "470",
+        "name": "마이크로바이옴",
+        "change_rate": 0.77,
+        "breadth": 0.4444444444444444,
+        "trading_value": 103690569000.0,
+        "stocks": [
+          {
+            "code": "950200",
+            "name": "소마젠"
+          },
+          {
+            "code": "376270",
+            "name": "HEM파마"
+          },
+          {
+            "code": "038290",
+            "name": "마크로젠"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 25.572929100023867,
+        "drawdown": -5.110738789816727,
+        "consolidation_range": 11.512247359763371,
+        "down_volume_ratio": 0.7720498022894603,
+        "trend_breadth": 1.0,
+        "score": 35.4922626662308,
+        "turnover_spike_ratio": 2.0253869264738418,
+        "days_since_turnover_spike": 0,
+        "turnover_cooldown_ratio": 0.29048817351942585
+      }
+    }
+  ]
+}

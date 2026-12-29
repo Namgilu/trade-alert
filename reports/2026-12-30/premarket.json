@@ -1,0 +1,429 @@
+{
+  "version": 2,
+  "market_date": "2026-12-30",
+  "generated_at": "2026-12-30T07:30:45.755314+09:00",
+  "mode": "premarket",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": 0.52,
+      "breadth": 0.4146341463414634,
+      "trading_value": 64280274000.0,
+      "score": 73.54988845445885,
+      "pattern": {
+        "peak_return": 28.268624522979934,
+        "drawdown": -12.7707104828371,
+        "consolidation_range": 8.861494490346388,
+        "down_volume_ratio": 0.6925272380549289,
+        "trend_breadth": 1.0,
+        "score": 77.70575112289276,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 43,
+        "turnover_cooldown_ratio": 0.09050072723856317
+      },
+      "stocks": [
+        {
+          "code": "261780",
+          "name": "아리바이오랩",
+          "change_rate": 11.64,
+          "trade_amount": 13878145000.0,
+          "trade_volume": 2937293.0,
+          "previous_volume": 1348103.0,
+          "relative_volume": 2.178834258213208,
+          "score": 65.88747211361472,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "064550",
+          "name": "바이오니아",
+          "change_rate": 8.18,
+          "trade_amount": 27068956000.0,
+          "trade_volume": 2729392.0,
+          "previous_volume": 1279865.0,
+          "relative_volume": 2.1325624186925967,
+          "score": 63.08747211361472,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "389470",
+          "name": "인벤티지랩",
+          "change_rate": 5.66,
+          "trade_amount": 948379000.0,
+          "trade_volume": 41268.0,
+          "previous_volume": 42635.0,
+          "relative_volume": 0.9679371408467222,
+          "score": 59.210549036691646,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "241",
+      "name": "바이오시밀러(복제 바이오의약품)",
+      "change_rate": 3.32,
+      "breadth": 0.8095238095238095,
+      "trading_value": 421886197000.0,
+      "score": 73.45126232765048,
+      "pattern": {
+        "peak_return": 50.664765146984394,
+        "drawdown": -15.397218541056956,
+        "consolidation_range": 10.402352209929756,
+        "down_volume_ratio": 0.787530380938228,
+        "trend_breadth": 1.0,
+        "score": 77.43222261942049,
+        "turnover_spike_ratio": 2.299065651403375,
+        "days_since_turnover_spike": 40,
+        "turnover_cooldown_ratio": 0.19378058657853875
+      },
+      "stocks": [
+        {
+          "code": "000250",
+          "name": "삼천당제약",
+          "change_rate": 20.29,
+          "trade_amount": 69024848000.0,
+          "trade_volume": 318066.0,
+          "previous_volume": 171718.0,
+          "relative_volume": 1.8522577714625141,
+          "score": 67.3354196944864,
+          "signal": "장전 관심",
+          "event_summary": {
+            "score": 5.354924045722807,
+            "direction": "중립",
+            "relevance": 0.62,
+            "confirmed": 0.9,
+            "event_type": "contract",
+            "horizon": "open",
+            "confidence": 0.56,
+            "event_count": 1,
+            "primary_event": {
+              "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900592",
+              "published_at": "2026-12-29T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900592",
+              "published_at": "2026-12-29T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "196170",
+          "name": "알테오젠",
+          "change_rate": 8.74,
+          "trade_amount": 107686427000.0,
+          "trade_volume": 585308.0,
+          "previous_volume": 382284.0,
+          "relative_volume": 1.5310816042523359,
+          "score": 63.92435404345109,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "009420",
+          "name": "한올바이오파마",
+          "change_rate": 7.29,
+          "trade_amount": 15229000000.0,
+          "trade_volume": 249359.0,
+          "previous_volume": 287794.0,
+          "relative_volume": 0.8664496132650438,
+          "score": 61.693584812681856,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "285",
+      "name": "마스크",
+      "change_rate": -0.13,
+      "breadth": 0.3181818181818182,
+      "trading_value": 10836192000.0,
+      "score": 67.99682343978739,
+      "pattern": {
+        "peak_return": 23.437469434065616,
+        "drawdown": -6.829784568740127,
+        "consolidation_range": 7.607495742545933,
+        "down_volume_ratio": 0.4680412703443598,
+        "trend_breadth": 1.0,
+        "score": 70.13718111056426,
+        "turnover_spike_ratio": 7.139764154146404,
+        "days_since_turnover_spike": 15,
+        "turnover_cooldown_ratio": 0.12198753656703491
+      },
+      "stocks": [
+        {
+          "code": "001060",
+          "name": "JW중외제약",
+          "change_rate": 3.17,
+          "trade_amount": 3306000000.0,
+          "trade_volume": 126173.0,
+          "previous_volume": 46451.0,
+          "relative_volume": 2.716260145099137,
+          "score": 63.67392800614001,
+          "signal": "장전 관심",
+          "event_summary": {
+            "score": 35.20877983231079,
+            "direction": "호재",
+            "relevance": 0.89,
+            "confirmed": 0.9,
+            "event_type": "product",
+            "horizon": "open",
+            "confidence": 0.57,
+            "event_count": 1,
+            "primary_event": {
+              "title": "투자판단관련주요경영사항              (비만치료제 Bofanglutide Injection의 한국 식약처(MFDS) 제3상 임상시험 계획 승인)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800382",
+              "published_at": "2026-12-29T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "투자판단관련주요경영사항              (비만치료제 Bofanglutide Injection의 한국 식약처(MFDS) 제3상 임상시험 계획 승인)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800382",
+              "published_at": "2026-12-29T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "294140",
+          "name": "레몬",
+          "change_rate": 6.9,
+          "trade_amount": 26906000.0,
+          "trade_volume": 14017.0,
+          "previous_volume": 8599.0,
+          "relative_volume": 1.630073264333062,
+          "score": 59.72997509071609,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "047770",
+          "name": "코데즈컴바인",
+          "change_rate": 3.61,
+          "trade_amount": 688659000.0,
+          "trade_volume": 305034.0,
+          "previous_volume": 347414.0,
+          "relative_volume": 0.8780129758731657,
+          "score": 54.66843662917762,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "513",
+      "name": "미용기기",
+      "change_rate": 2.26,
+      "breadth": 0.9473684210526315,
+      "trading_value": 87261109000.0,
+      "score": 38.584792974324586,
+      "pattern": {
+        "peak_return": 25.613223794622254,
+        "drawdown": -5.5515621321583275,
+        "consolidation_range": 18.64197481637624,
+        "down_volume_ratio": 0.6706190599723755,
+        "trend_breadth": 1.0,
+        "score": 36.56651912509891,
+        "turnover_spike_ratio": 2.230076807435463,
+        "days_since_turnover_spike": 6,
+        "turnover_cooldown_ratio": 0.34376484839890487
+      },
+      "stocks": [
+        {
+          "code": "216080",
+          "name": "제테마",
+          "change_rate": 3.85,
+          "trade_amount": 528443000.0,
+          "trade_volume": 123998.0,
+          "previous_volume": 288714.0,
+          "relative_volume": 0.42948384906862846,
+          "score": 47.720428679938344,
+          "signal": "낮은 우선순위",
+          "event_summary": {
+            "score": 0.13006871962057134,
+            "direction": "중립",
+            "relevance": 0.69,
+            "confirmed": 0.9,
+            "event_type": "financing",
+            "horizon": "open",
+            "confidence": 0.22,
+            "event_count": 3,
+            "primary_event": {
+              "title": "[첨부정정]주요사항보고서(자기전환사채만기전취득결정)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000474",
+              "published_at": "2026-12-29T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "[첨부정정]주요사항보고서(자기전환사채만기전취득결정)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000474",
+              "published_at": "2026-12-29T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "주식등의대량보유상황보고서(일반)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000456",
+              "published_at": "2026-12-29T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000311",
+              "published_at": "2026-12-29T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "086900",
+          "name": "메디톡스",
+          "change_rate": 3.67,
+          "trade_amount": 1846462000.0,
+          "trade_volume": 22165.0,
+          "previous_volume": 6714.0,
+          "relative_volume": 3.301310694072088,
+          "score": 47.40773670511962,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "336570",
+          "name": "원텍",
+          "change_rate": 2.84,
+          "trade_amount": 630103000.0,
+          "trade_volume": 159912.0,
+          "previous_volume": 110180.0,
+          "relative_volume": 1.451370484661463,
+          "score": 46.130813628196535,
+          "signal": "낮은 우선순위",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "470",
+      "name": "마이크로바이옴",
+      "change_rate": 0.77,
+      "breadth": 0.4444444444444444,
+      "trading_value": 103690569000.0,
+      "score": 37.66842326629618,
+      "pattern": {
+        "peak_return": 25.572929100023867,
+        "drawdown": -5.110738789816727,
+        "consolidation_range": 11.512247359763371,
+        "down_volume_ratio": 0.7720498022894603,
+        "trend_breadth": 1.0,
+        "score": 35.4922626662308,
+        "turnover_spike_ratio": 2.0253869264738418,
+        "days_since_turnover_spike": 0,
+        "turnover_cooldown_ratio": 0.29048817351942585
+      },
+      "stocks": [
+        {
+          "code": "950200",
+          "name": "소마젠",
+          "change_rate": 28.68,
+          "trade_amount": 28484658000.0,
+          "trade_volume": 4449111.0,
+          "previous_volume": 2396687.0,
+          "relative_volume": 1.8563587986249352,
+          "score": 56.91710581657405,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "376270",
+          "name": "HEM파마",
+          "change_rate": 12.1,
+          "trade_amount": 3012276000.0,
+          "trade_volume": 88978.0,
+          "previous_volume": 34356.0,
+          "relative_volume": 2.5898824077308187,
+          "score": 56.91710581657405,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        },
+        {
+          "code": "038290",
+          "name": "마크로젠",
+          "change_rate": 9.27,
+          "trade_amount": 38418971000.0,
+          "trade_volume": 1522004.0,
+          "previous_volume": 2744597.0,
+          "relative_volume": 0.5545455307281907,
+          "score": 55.79402889349713,
+          "signal": "장전 관심",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": null,
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 15,
+  "telegram_text": "🌅 2026-12-30 07:30 3개월 조정 후보\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 강도 74/100\n   등락 +0.52% · 확산도 41%\n   3개월 고점상승 +28.3% · 고점대비 -12.8%\n   15일 변동폭 8.9% · 하락거래대금비 0.69 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 43거래일 · 현재/고점 0.09배\n   1) 아리바이오랩(261780) · 장전 관심 66 · 전일 +11.64%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 바이오니아(064550) · 장전 관심 63 · 전일 +8.18%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 인벤티지랩(389470) · 장전 관심 59 · 전일 +5.66%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 바이오시밀러(복제 바이오의약품) · 강도 73/100\n   등락 +3.32% · 확산도 81%\n   3개월 고점상승 +50.7% · 고점대비 -15.4%\n   15일 변동폭 10.4% · 하락거래대금비 0.79 · 60일선 상회 100%\n   거래대금 최대 2.3배 · 폭발 후 40거래일 · 현재/고점 0.19배\n   1) 삼천당제약(000250) · 장전 관심 67 · 전일 +20.29%\n     이벤트: 중립 +5 · 수주·계약 · 시초가\n     핵심 공시: [기재정정]단일판매ㆍ공급계약체결(자율공시)\n   2) 알테오젠(196170) · 장전 관심 64 · 전일 +8.74%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 한올바이오파마(009420) · 장전 관심 62 · 전일 +7.29%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n3. 마스크 · 강도 68/100\n   등락 -0.13% · 확산도 32%\n   3개월 고점상승 +23.4% · 고점대비 -6.8%\n   15일 변동폭 7.6% · 하락거래대금비 0.47 · 60일선 상회 100%\n   거래대금 최대 7.1배 · 폭발 후 15거래일 · 현재/고점 0.12배\n   1) JW중외제약(001060) · 장전 관심 64 · 전일 +3.17%\n     이벤트: 호재 +35 · 제품·기술 · 시초가\n     핵심 공시: 투자판단관련주요경영사항              (비만치료제 Bofanglutide Injection의 한국 식약처(MFDS\n   2) 레몬(294140) · 장전 관심 60 · 전일 +6.90%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 코데즈컴바인(047770) · 낮은 우선순위 55 · 전일 +3.61%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n4. 미용기기 · 강도 39/100\n   등락 +2.26% · 확산도 95%\n   3개월 고점상승 +25.6% · 고점대비 -5.6%\n   15일 변동폭 18.6% · 하락거래대금비 0.67 · 60일선 상회 100%\n   거래대금 최대 2.2배 · 폭발 후 6거래일 · 현재/고점 0.34배\n   1) 제테마(216080) · 낮은 우선순위 48 · 전일 +3.85%\n     이벤트: 중립 +0 · 자금조달 · 시초가\n     핵심 공시: [첨부정정]주요사항보고서(자기전환사채만기전취득결정)\n   2) 메디톡스(086900) · 낮은 우선순위 47 · 전일 +3.67%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 원텍(336570) · 낮은 우선순위 46 · 전일 +2.84%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n5. 마이크로바이옴 · 강도 38/100\n   등락 +0.77% · 확산도 44%\n   3개월 고점상승 +25.6% · 고점대비 -5.1%\n   15일 변동폭 11.5% · 하락거래대금비 0.77 · 60일선 상회 100%\n   거래대금 최대 2.0배 · 폭발 후 0거래일 · 현재/고점 0.29배\n   1) 소마젠(950200) · 장전 관심 57 · 전일 +28.68%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) HEM파마(376270) · 장전 관심 57 · 전일 +12.10%\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 마크로젠(038290) · 장전 관심 56 · 전일 +9.27%\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 15건\n※ 3개월 가격·거래량 패턴과 뉴스·공시를 결합한 후보이며 09:10 최종확인 전에는 거래 신호가 아닙니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
