@@ -1,0 +1,108 @@
+{
+  "version": 4,
+  "market_date": "2026-12-31",
+  "candidates": [
+    {
+      "theme": {
+        "id": "108",
+        "name": "백신/진단시약/방역(신종플루, AI 등)",
+        "change_rate": 2.72,
+        "breadth": 0.9512195121951219,
+        "trading_value": 97175475000.0,
+        "stocks": [
+          {
+            "code": "950130",
+            "name": "엑세스바이오"
+          },
+          {
+            "code": "302440",
+            "name": "SK바이오사이언스"
+          },
+          {
+            "code": "206650",
+            "name": "유바이오로직스"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 28.76133370808742,
+        "drawdown": -10.398073807970254,
+        "consolidation_range": 11.093648233472674,
+        "down_volume_ratio": 0.6005369110171354,
+        "trend_breadth": 1.0,
+        "score": 70.56722089252364,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 44,
+        "turnover_cooldown_ratio": 0.09050072723856317
+      }
+    },
+    {
+      "theme": {
+        "id": "241",
+        "name": "바이오시밀러(복제 바이오의약품)",
+        "change_rate": 3.83,
+        "breadth": 0.9523809523809523,
+        "trading_value": 635909807000.0,
+        "stocks": [
+          {
+            "code": "053030",
+            "name": "바이넥스"
+          },
+          {
+            "code": "000250",
+            "name": "삼천당제약"
+          },
+          {
+            "code": "334970",
+            "name": "프레스티지바이오로직스"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 43.15979294697103,
+        "drawdown": -12.156932011179434,
+        "consolidation_range": 14.630762299570076,
+        "down_volume_ratio": 0.8735694432873841,
+        "trend_breadth": 1.0,
+        "score": 67.91951622542146,
+        "turnover_spike_ratio": 2.299065651403375,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.21126700400324067
+      }
+    },
+    {
+      "theme": {
+        "id": "172",
+        "name": "제약업체",
+        "change_rate": 6.41,
+        "breadth": 0.9101123595505618,
+        "trading_value": 444370495000.0,
+        "stocks": [
+          {
+            "code": "000250",
+            "name": "삼천당제약"
+          },
+          {
+            "code": "207940",
+            "name": "삼성바이오로직스"
+          },
+          {
+            "code": "308430",
+            "name": "셀비온"
+          }
+        ]
+      },
+      "pattern": {
+        "peak_return": 33.06882652059227,
+        "drawdown": -11.436351632406982,
+        "consolidation_range": 14.696965606330314,
+        "down_volume_ratio": 0.604851483386178,
+        "trend_breadth": 1.0,
+        "score": 57.34748724734045,
+        "turnover_spike_ratio": 1.8864474387201526,
+        "days_since_turnover_spike": 43,
+        "turnover_cooldown_ratio": 0.2602922272863639
+      }
+    }
+  ]
+}
