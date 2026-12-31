@@ -1,0 +1,358 @@
+{
+  "version": 2,
+  "market_date": "2027-01-01",
+  "generated_at": "2027-01-01T08:50:30.291782+09:00",
+  "mode": "preopen",
+  "themes": [
+    {
+      "id": "108",
+      "name": "백신/진단시약/방역(신종플루, AI 등)",
+      "change_rate": 2.72,
+      "breadth": 0.9512195121951219,
+      "trading_value": 97175475000.0,
+      "score": 66.23522281083149,
+      "pattern": {
+        "peak_return": 28.76133370808742,
+        "drawdown": -10.398073807970254,
+        "consolidation_range": 11.093648233472674,
+        "down_volume_ratio": 0.6005369110171354,
+        "trend_breadth": 1.0,
+        "score": 70.56722089252364,
+        "turnover_spike_ratio": 6.643257107021263,
+        "days_since_turnover_spike": 44,
+        "turnover_cooldown_ratio": 0.09050072723856317
+      },
+      "stocks": [
+        {
+          "code": "302440",
+          "name": "SK바이오사이언스",
+          "change_rate": 5.99,
+          "trade_amount": 5319000000.0,
+          "trade_volume": 135336.0,
+          "previous_volume": 38310.0,
+          "relative_volume": 3.53265465935787,
+          "score": 48.95835640664012,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 39600.0,
+            "expected_change_rate": 5.46,
+            "expected_volume": 7706.0,
+            "expected_trade_amount": 305157600.0,
+            "total_ask_volume": 689.0,
+            "total_bid_volume": 895.0,
+            "bid_ask_ratio": 1.2989840348330914,
+            "order_imbalance": 0.13005050505050506
+          },
+          "has_error": true
+        },
+        {
+          "code": "950130",
+          "name": "엑세스바이오",
+          "change_rate": 9.17,
+          "trade_amount": 440608000.0,
+          "trade_volume": 149943.0,
+          "previous_volume": 183521.0,
+          "relative_volume": 0.8170345628020771,
+          "score": 61.65263583665156,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 3220.0,
+            "expected_change_rate": 18.17,
+            "expected_volume": 1.0,
+            "expected_trade_amount": 3220.0,
+            "total_ask_volume": 1293.0,
+            "total_bid_volume": 3179.0,
+            "bid_ask_ratio": 2.4586233565351896,
+            "order_imbalance": 0.4217352415026834
+          },
+          "has_error": true
+        },
+        {
+          "code": "206650",
+          "name": "유바이오로직스",
+          "change_rate": 5.01,
+          "trade_amount": 1830370000.0,
+          "trade_volume": 201978.0,
+          "previous_volume": 88370.0,
+          "relative_volume": 2.285594658820867,
+          "score": 40.430139281364625,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 9200.0,
+            "expected_change_rate": 4.66,
+            "expected_volume": 1.0,
+            "expected_trade_amount": 9200.0,
+            "total_ask_volume": 3683.0,
+            "total_bid_volume": 1334.0,
+            "bid_ask_ratio": 0.36220472440944884,
+            "order_imbalance": -0.4682080924855491
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "241",
+      "name": "바이오시밀러(복제 바이오의약품)",
+      "change_rate": 3.83,
+      "breadth": 0.9523809523809523,
+      "trading_value": 635909807000.0,
+      "score": 72.08728368069633,
+      "pattern": {
+        "peak_return": 43.15979294697103,
+        "drawdown": -12.156932011179434,
+        "consolidation_range": 14.630762299570076,
+        "down_volume_ratio": 0.8735694432873841,
+        "trend_breadth": 1.0,
+        "score": 67.91951622542146,
+        "turnover_spike_ratio": 2.299065651403375,
+        "days_since_turnover_spike": 41,
+        "turnover_cooldown_ratio": 0.21126700400324067
+      },
+      "stocks": [
+        {
+          "code": "053030",
+          "name": "바이넥스",
+          "change_rate": 29.98,
+          "trade_amount": 25295141000.0,
+          "trade_volume": 2366259.0,
+          "previous_volume": 193664.0,
+          "relative_volume": 12.21837305849306,
+          "score": 68.63693704421007,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 11490.0,
+            "expected_change_rate": 29.98,
+            "expected_volume": 12296.0,
+            "expected_trade_amount": 141281040.0,
+            "total_ask_volume": 0.0,
+            "total_bid_volume": 69111.0,
+            "bid_ask_ratio": null,
+            "order_imbalance": 1.0
+          },
+          "has_error": true
+        },
+        {
+          "code": "000250",
+          "name": "삼천당제약",
+          "change_rate": 11.16,
+          "trade_amount": 105222693000.0,
+          "trade_volume": 416013.0,
+          "previous_volume": 318066.0,
+          "relative_volume": 1.3079455207409783,
+          "score": 61.75513224089795,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 261000.0,
+            "expected_change_rate": 12.02,
+            "expected_volume": 4850.0,
+            "expected_trade_amount": 1265850000.0,
+            "total_ask_volume": 1803.0,
+            "total_bid_volume": 2009.0,
+            "bid_ask_ratio": 1.1142540210759844,
+            "order_imbalance": 0.0540398740818468
+          },
+          "has_error": true
+        },
+        {
+          "code": "334970",
+          "name": "프레스티지바이오로직스",
+          "change_rate": 9.19,
+          "trade_amount": 327180000.0,
+          "trade_volume": 289632.0,
+          "previous_volume": 77949.0,
+          "relative_volume": 3.7156602393872915,
+          "score": 56.02998019353765,
+          "signal": "장전 제외",
+          "event_summary": {
+            "score": 5.451377890930273,
+            "direction": "중립",
+            "relevance": 0.7,
+            "confirmed": 0.9,
+            "event_type": "contract",
+            "horizon": "open",
+            "confidence": 0.24,
+            "event_count": 1,
+            "primary_event": {
+              "title": "[기재정정]단일판매ㆍ공급계약체결",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900066",
+              "published_at": "2026-12-31T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "[기재정정]단일판매ㆍ공급계약체결",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900066",
+              "published_at": "2026-12-31T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": {
+            "expected_price": 1177.0,
+            "expected_change_rate": 10.41,
+            "expected_volume": 1707.0,
+            "expected_trade_amount": 2009139.0,
+            "total_ask_volume": 2180.0,
+            "total_bid_volume": 1254.0,
+            "bid_ask_ratio": 0.5752293577981651,
+            "order_imbalance": -0.26965637740244613
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    },
+    {
+      "id": "172",
+      "name": "제약업체",
+      "change_rate": 6.41,
+      "breadth": 0.9101123595505618,
+      "trading_value": 444370495000.0,
+      "score": 73.9866152973928,
+      "pattern": {
+        "peak_return": 33.06882652059227,
+        "drawdown": -11.436351632406982,
+        "consolidation_range": 14.696965606330314,
+        "down_volume_ratio": 0.604851483386178,
+        "trend_breadth": 1.0,
+        "score": 57.34748724734045,
+        "turnover_spike_ratio": 1.8864474387201526,
+        "days_since_turnover_spike": 43,
+        "turnover_cooldown_ratio": 0.2602922272863639
+      },
+      "stocks": [
+        {
+          "code": "207940",
+          "name": "삼성바이오로직스",
+          "change_rate": 8.25,
+          "trade_amount": 181814000000.0,
+          "trade_volume": 116231.0,
+          "previous_volume": 42645.0,
+          "relative_volume": 2.7255481299097197,
+          "score": 76.75403990064912,
+          "signal": "장전 유효",
+          "event_summary": {
+            "score": 6.657315927657449,
+            "direction": "중립",
+            "relevance": 0.77,
+            "confirmed": 0.9,
+            "event_type": "contract",
+            "horizon": "open",
+            "confidence": 0.25,
+            "event_count": 4,
+            "primary_event": {
+              "title": "[기재정정]단일판매ㆍ공급계약체결",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800749",
+              "published_at": "2026-12-31T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          },
+          "events": [
+            {
+              "title": "[기재정정]단일판매ㆍ공급계약체결",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800749",
+              "published_at": "2026-12-31T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800735",
+              "published_at": "2026-12-31T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800323",
+              "published_at": "2026-12-31T00:00:00+09:00",
+              "source_kind": "disclosure"
+            },
+            {
+              "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000242",
+              "published_at": "2026-12-31T00:00:00+09:00",
+              "source_kind": "disclosure"
+            }
+          ],
+          "preopen_quote": {
+            "expected_price": 1591000.0,
+            "expected_change_rate": 8.45,
+            "expected_volume": 5484.0,
+            "expected_trade_amount": 8725044000.0,
+            "total_ask_volume": 302.0,
+            "total_bid_volume": 387.0,
+            "bid_ask_ratio": 1.281456953642384,
+            "order_imbalance": 0.12336719883889695
+          },
+          "has_error": true
+        },
+        {
+          "code": "000250",
+          "name": "삼천당제약",
+          "change_rate": 11.16,
+          "trade_amount": 105222693000.0,
+          "trade_volume": 416013.0,
+          "previous_volume": 318066.0,
+          "relative_volume": 1.3079455207409783,
+          "score": 62.04003198340242,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 261000.0,
+            "expected_change_rate": 12.02,
+            "expected_volume": 4850.0,
+            "expected_trade_amount": 1265850000.0,
+            "total_ask_volume": 1803.0,
+            "total_bid_volume": 2009.0,
+            "bid_ask_ratio": 1.1142540210759844,
+            "order_imbalance": 0.0540398740818468
+          },
+          "has_error": true
+        },
+        {
+          "code": "308430",
+          "name": "셀비온",
+          "change_rate": 7.33,
+          "trade_amount": 1104820000.0,
+          "trade_volume": 70536.0,
+          "previous_volume": 29305.0,
+          "relative_volume": 2.406961269407951,
+          "score": 43.6574377982565,
+          "signal": "장전 제외",
+          "event_summary": null,
+          "events": [],
+          "preopen_quote": {
+            "expected_price": 16040.0,
+            "expected_change_rate": 6.86,
+            "expected_volume": 815.0,
+            "expected_trade_amount": 13072600.0,
+            "total_ask_volume": 1106.0,
+            "total_bid_volume": 142.0,
+            "bid_ask_ratio": 0.12839059674502712,
+            "order_imbalance": -0.7724358974358975
+          },
+          "has_error": true
+        }
+      ],
+      "data_error": false,
+      "summary_unavailable": false
+    }
+  ],
+  "emerging_themes": [],
+  "warning_count": 9,
+  "telegram_text": "⏱️ 2027-01-01 08:55 장전 중간확정\n\n당일 추적 테마 · 장전 선정 순서\n\n1. 백신/진단시약/방역(신종플루, AI 등) · 강도 66/100\n   등락 +2.72% · 확산도 95%\n   3개월 고점상승 +28.8% · 고점대비 -10.4%\n   15일 변동폭 11.1% · 하락거래대금비 0.60 · 60일선 상회 100%\n   거래대금 최대 6.6배 · 폭발 후 44거래일 · 현재/고점 0.09배\n   1) SK바이오사이언스(302440) · 장전 제외 49\n     예상 +5.46% · 체결가 39,600원 · 거래량 7,706주\n     매수/매도 잔량비 1.30배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 엑세스바이오(950130) · 장전 제외 62\n     예상 +18.17% · 체결가 3,220원 · 거래량 1주\n     매수/매도 잔량비 2.46배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 유바이오로직스(206650) · 장전 제외 40\n     예상 +4.66% · 체결가 9,200원 · 거래량 1주\n     매수/매도 잔량비 0.36배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n2. 바이오시밀러(복제 바이오의약품) · 강도 72/100\n   등락 +3.83% · 확산도 95%\n   3개월 고점상승 +43.2% · 고점대비 -12.2%\n   15일 변동폭 14.6% · 하락거래대금비 0.87 · 60일선 상회 100%\n   거래대금 최대 2.3배 · 폭발 후 41거래일 · 현재/고점 0.21배\n   1) 바이넥스(053030) · 장전 제외 69\n     예상 +29.98% · 체결가 11,490원 · 거래량 12,296주\n     매수/매도 잔량비 -\n     이벤트: 분석할 신규 뉴스·공시 없음\n   2) 삼천당제약(000250) · 장전 제외 62\n     예상 +12.02% · 체결가 261,000원 · 거래량 4,850주\n     매수/매도 잔량비 1.11배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 프레스티지바이오로직스(334970) · 장전 제외 56\n     예상 +10.41% · 체결가 1,177원 · 거래량 1,707주\n     매수/매도 잔량비 0.58배\n     이벤트: 중립 +5 · 수주·계약 · 시초가\n     핵심 공시: [기재정정]단일판매ㆍ공급계약체결\n\n3. 제약업체 · 강도 74/100\n   등락 +6.41% · 확산도 91%\n   3개월 고점상승 +33.1% · 고점대비 -11.4%\n   15일 변동폭 14.7% · 하락거래대금비 0.60 · 60일선 상회 100%\n   거래대금 최대 1.9배 · 폭발 후 43거래일 · 현재/고점 0.26배\n   1) 삼성바이오로직스(207940) · 장전 유효 77\n     예상 +8.45% · 체결가 1,591,000원 · 거래량 5,484주\n     매수/매도 잔량비 1.28배\n     이벤트: 중립 +7 · 수주·계약 · 시초가\n     핵심 공시: [기재정정]단일판매ㆍ공급계약체결\n   2) 삼천당제약(000250) · 장전 제외 62\n     예상 +12.02% · 체결가 261,000원 · 거래량 4,850주\n     매수/매도 잔량비 1.11배\n     이벤트: 분석할 신규 뉴스·공시 없음\n   3) 셀비온(308430) · 장전 제외 44\n     예상 +6.86% · 체결가 16,040원 · 거래량 815주\n     매수/매도 잔량비 0.13배\n     이벤트: 분석할 신규 뉴스·공시 없음\n\n⚠️ 일부 데이터 처리 실패: 9건\n※ 동시호가 예상체결 데이터는 09:00 전 바뀔 수 있으며 09:10 최종 확인 전 중간 신호입니다.\n\n※ 본 알림은 정보 제공용 참고자료이며 투자 권유나 매매 신호가 아닙니다. 모든 투자 판단과 손익의 책임은 이용자 본인에게 있으며 서비스 제공자는 투자 결과에 책임지지 않습니다."
+}
